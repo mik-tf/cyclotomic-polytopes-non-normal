@@ -1,0 +1,543 @@
+check2.py sha256: 14600df7fa89d01c3ce7409d9b5f839f9b07dc56ecb7da659224a5c58e9fe1e3
+data file sha256: 81a690dcbecbcfd1582fd3f305730fe2bfd9868e432c2215c8cc166eab61606b
+Python: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+rows to do: facet (m = 105)
+
+======================================================================
+ROW facet: m = 105, record of Appendix A at line 238, table row at line 135, |S| = 49, h = 13 (paper)
+-- 1a. m, Phi_m, the points
+   m = 105, prime factors (trial division) (3, 5, 7)
+[1] m is odd  (paper.md line 25)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[2] number of distinct primes of m is at least 3  (paper.md line 25)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[3] 3 | m or 385 | m (remainders 0, 105)  (paper.md line 25)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[4] primes of m, and the table's  (paper.md line 135)
+      computed: (3, 5, 7)
+      paper:    (3, 5, 7)
+      equal:    yes
+   Phi_m by exact division, coefficients from x^0: (1, 1, 1, 0, 0, -1, -1, -2, -1, -1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, -1, 0, -1, 0, -1, 0, -1, 0, -1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, -1, -1, -2, -1, -1, 0, 0, 1, 1, 1)
+[5] degree of Phi_m, and phi(m) = product of (p-1)p^(e-1)  (paper.md line 21)
+      computed: 48
+      paper:    48
+      equal:    yes
+[6] Moebius identity: Phi_m times product of (x^(m/d)-1) over mu(d)=-1, against product over mu(d)=1  (paper.md line 161)
+      computed: (1, 0, 0, -1, 0, -1, 0, -1, 1, 0, 1, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 1, 0, 1, -1, 0, -1, 0, -1, 0, 0, 1)
+      paper:    (1, 0, 0, -1, 0, -1, 0, -1, 1, 0, 1, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 1, 0, 1, -1, 0, -1, 0, -1, 0, 0, 1)
+      equal:    yes
+[7] x^m mod Phi_m is 1  (paper.md line 161)
+      computed: (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[8] x^0..x^(phi-1) are the unit vectors (so the roots generate L_m = Z^phi)  (paper.md line 21)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[9] number of distinct points x^k mod Phi_m, k = 0..m-1  (paper.md line 21)
+      computed: 105
+      paper:    105
+      equal:    yes
+   [not computed: Phi_m is irreducible (classical); every root is a vertex of C_m (paper.md 33, 190, cited)]
+-- 1b. the functional (values on the power basis, divided by 2)
+[10] power basis exponents of the data  (paper.md line 238)
+      computed: (0, 47)
+      paper:    (0, 47)
+      equal:    yes
+   y(zeta^0) = -1/2
+   y(zeta^1) = 1
+   y(zeta^2) = -1/2
+   y(zeta^3) = 0
+   y(zeta^4) = -1/2
+   y(zeta^5) = -2
+   y(zeta^6) = 1/2
+   y(zeta^7) = 1/2
+   y(zeta^8) = 1
+   y(zeta^9) = 1
+   y(zeta^10) = 1
+   y(zeta^11) = 1
+   y(zeta^12) = 1
+   y(zeta^13) = 0
+   y(zeta^14) = 1
+   y(zeta^15) = 1
+   y(zeta^16) = -2
+   y(zeta^17) = -2
+   y(zeta^18) = 1
+   y(zeta^19) = -1
+   y(zeta^20) = 1
+   y(zeta^21) = 1/2
+   y(zeta^22) = -2
+   y(zeta^23) = 1
+   y(zeta^24) = 1
+   y(zeta^25) = -3/2
+   y(zeta^26) = 0
+   y(zeta^27) = -2
+   y(zeta^28) = -2
+   y(zeta^29) = 1
+   y(zeta^30) = -3/2
+   y(zeta^31) = -1
+   y(zeta^32) = 1
+   y(zeta^33) = -2
+   y(zeta^34) = 1
+   y(zeta^35) = 1
+   y(zeta^36) = 0
+   y(zeta^37) = 1/2
+   y(zeta^38) = -1
+   y(zeta^39) = 1
+   y(zeta^40) = 1
+   y(zeta^41) = -1/2
+   y(zeta^42) = 1
+   y(zeta^43) = -1/2
+   y(zeta^44) = -2
+   y(zeta^45) = -2
+   y(zeta^46) = 0
+   y(zeta^47) = 1
+   y(zeta^48) = 1
+   y(zeta^49) = 1
+   y(zeta^50) = -2
+   y(zeta^51) = 1
+   y(zeta^52) = 1
+   y(zeta^53) = -2
+   y(zeta^54) = 1
+   y(zeta^55) = -2
+   y(zeta^56) = -3/2
+   y(zeta^57) = 1
+   y(zeta^58) = -1/2
+   y(zeta^59) = 1
+   y(zeta^60) = 1
+   y(zeta^61) = 1
+   y(zeta^62) = 1
+   y(zeta^63) = 1
+   y(zeta^64) = 1/2
+   y(zeta^65) = 1/2
+   y(zeta^66) = 0
+   y(zeta^67) = 1
+   y(zeta^68) = 1
+   y(zeta^69) = -1/2
+   y(zeta^70) = -1/2
+   y(zeta^71) = -1
+   y(zeta^72) = 0
+   y(zeta^73) = 1
+   y(zeta^74) = -1/2
+   y(zeta^75) = 1
+   y(zeta^76) = 0
+   y(zeta^77) = -3/2
+   y(zeta^78) = -1/2
+   y(zeta^79) = 1
+   y(zeta^80) = 1
+   y(zeta^81) = -1
+   y(zeta^82) = -2
+   y(zeta^83) = -1
+   y(zeta^84) = -2
+   y(zeta^85) = 1
+   y(zeta^86) = 1
+   y(zeta^87) = 1
+   y(zeta^88) = 1
+   y(zeta^89) = 0
+   y(zeta^90) = 1
+   y(zeta^91) = 1
+   y(zeta^92) = 1
+   y(zeta^93) = -1/2
+   y(zeta^94) = -2
+   y(zeta^95) = 1/2
+   y(zeta^96) = -1
+   y(zeta^97) = 1
+   y(zeta^98) = 1
+   y(zeta^99) = -3/2
+   y(zeta^100) = 1
+   y(zeta^101) = 1
+   y(zeta^102) = -2
+   y(zeta^103) = 1
+   y(zeta^104) = -1/2
+[11] number of roots on which y is given  (paper.md line 53)
+      computed: 105
+      paper:    105
+      equal:    yes
+[12] sums of y over the 35 cosets of mu_3  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[13] sums of y over the 21 cosets of mu_5  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[14] sums of y over the 15 cosets of mu_7  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[15] set of values of y, and the paper's set  (paper.md line 53)
+      left:     {-2, -3/2, -1, -1/2, 0, 1/2, 1}
+      right:    {-2, -3/2, -1, -1/2, 0, 1/2, 1}
+      left subset right holds: yes
+[16] maximum of y on the roots  (paper.md line 53)
+      computed: 1
+      paper:    1
+      equal:    yes
+[17] number of roots where the maximum is attained  (paper.md line 53)
+      computed: 49
+      paper:    49
+      equal:    yes
+[18] max of 2 y(zeta^k), all k, and the bound  (paper.md line 162)
+      left:     2
+      right:    2
+      left <= right holds: yes
+[19] exponents of the listed relation outside the listed tight roots  (paper.md line 244)
+      computed: ()
+      paper:    ()
+      equal:    yes
+[20] listed tight roots, and roots without a coefficient in the list  (paper.md line 244)
+      computed: (49, 20)
+      paper:    (49, 20)
+      equal:    yes
+-- 1c. maximum, tight set
+[21] maximum of y (the normalisation max = 1)  (paper.md line 131)
+      computed: 1
+      paper:    1
+      equal:    yes
+[22] minimum of y, and the table's  (paper.md line 135)
+      computed: -2
+      paper:    -2
+      equal:    yes
+   tight set computed, exponents: (1, 8, 9, 10, 11, 12, 14, 15, 18, 20, 23, 24, 29, 32, 34, 35, 39, 40, 42, 47, 48, 49, 51, 52, 54, 57, 59, 60, 61, 62, 63, 67, 68, 73, 75, 79, 80, 85, 86, 87, 88, 90, 91, 92, 97, 98, 100, 101, 103)
+[23] S = {y = 1}, and the paper's S  (paper.md line 250)
+      computed: (1, 8, 9, 10, 11, 12, 14, 15, 18, 20, 23, 24, 29, 32, 34, 35, 39, 40, 42, 47, 48, 49, 51, 52, 54, 57, 59, 60, 61, 62, 63, 67, 68, 73, 75, 79, 80, 85, 86, 87, 88, 90, 91, 92, 97, 98, 100, 101, 103)
+      paper:    (1, 8, 9, 10, 11, 12, 14, 15, 18, 20, 23, 24, 29, 32, 34, 35, 39, 40, 42, 47, 48, 49, 51, 52, 54, 57, 59, 60, 61, 62, 63, 67, 68, 73, 75, 79, 80, 85, 86, 87, 88, 90, 91, 92, 97, 98, 100, 101, 103)
+      equal:    yes
+[24] |S|, and the table's  (paper.md line 135)
+      computed: 49
+      paper:    49
+      equal:    yes
+[25] |S|, and the text's  (paper.md line 53)
+      computed: 49
+      paper:    49
+      equal:    yes
+[26] value of y on the listed tight roots  (paper.md line 250)
+      computed: (1)
+      paper:    (1)
+      equal:    yes
+[27] the origin is not in F: y(0) and 1  (paper.md line 33)
+      left:     0
+      right:    1
+      left != right holds: yes
+-- 2. rank of S and the relations (matrix 48 x 49)
+[28] rank of S (fraction-free elimination, rows = roots)  (paper.md line 53)
+      computed: 48
+      paper:    48
+      equal:    yes
+[29] rank by the rational elimination of the transposed matrix agrees  (paper.md line 39)
+      computed: 48
+      paper:    48
+      equal:    yes
+[30] (vectors, rank)  (paper.md line 53)
+      computed: (49, 48)
+      paper:    (49, 48)
+      equal:    yes
+[31] dimension of F (rank of the differences), and phi(m) - 1 (F is a facet)  (paper.md line 53)
+      computed: 47
+      paper:    47
+      equal:    yes
+[32] (tight roots, size of the matrix)  (paper.md line 163)
+      computed: (49, 48, 49)
+      paper:    (49, 48, 49)
+      equal:    yes
+[33] dimension of the relation space (H2)  (paper.md line 40)
+      computed: 1
+      paper:    1
+      equal:    yes
+   primitive generator computed: 1:1 8:-1 9:0 10:-1 11:-1 12:0 14:0 15:0 18:2 20:1 23:-1 24:1 29:0 32:-1 34:-1 35:0 39:1 40:0 42:0 47:0 48:1 49:0 51:-1 52:-2 54:0 57:0 59:2 60:1 61:1 62:0 63:0 67:-1 68:-1 73:-1 75:0 79:0 80:1 85:0 86:-1 87:-1 88:1 90:1 91:1 92:0 97:-1 98:-1 100:0 101:1 103:0
+[34] the relation a (up to the sign stated above)  (paper.md line 244)
+      computed: 1:1 8:-1 9:0 10:-1 11:-1 12:0 14:0 15:0 18:2 20:1 23:-1 24:1 29:0 32:-1 34:-1 35:0 39:1 40:0 42:0 47:0 48:1 49:0 51:-1 52:-2 54:0 57:0 59:2 60:1 61:1 62:0 63:0 67:-1 68:-1 73:-1 75:0 79:0 80:1 85:0 86:-1 87:-1 88:1 90:1 91:1 92:0 97:-1 98:-1 100:0 101:1 103:0
+      paper:    1:1 8:-1 9:0 10:-1 11:-1 12:0 14:0 15:0 18:2 20:1 23:-1 24:1 29:0 32:-1 34:-1 35:0 39:1 40:0 42:0 47:0 48:1 49:0 51:-1 52:-2 54:0 57:0 59:2 60:1 61:1 62:0 63:0 67:-1 68:-1 73:-1 75:0 79:0 80:1 85:0 86:-1 87:-1 88:1 90:1 91:1 92:0 97:-1 98:-1 100:0 101:1 103:0
+      equal:    yes
+[35] sum of a_w w in the power basis  (paper.md line 35)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[36] sum of a_w w with the paper's a  (paper.md line 244)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[37] gcd of the paper's a (primitive)  (paper.md line 40)
+      computed: 1
+      paper:    1
+      equal:    yes
+[38] sum of the entries of a  (paper.md line 35)
+      computed: 0
+      paper:    0
+      equal:    yes
+   support 29, multiplicities of the entries: -2:1 -1:14 0:20 1:12 2:2
+[39] set of entries of a, and Section 5's set  (paper.md line 131)
+      left:     {-2, -1, 0, 1, 2}
+      right:    {-2, -1, 0, 1, 2}
+      left subset right holds: yes
+[40] size of the support of a  (paper.md line 53)
+      computed: 29
+      paper:    29
+      equal:    yes
+[41] set of nonzero entries of a, and the text's set  (paper.md line 53)
+      computed: {-2, -1, 1, 2}
+      paper:    {-2, -1, 1, 2}
+      equal:    yes
+[42] exponents where a = 2  (paper.md line 53)
+      computed: (18, 59)
+      paper:    (18, 59)
+      equal:    yes
+[43] exponents where a = -2  (paper.md line 53)
+      computed: (52)
+      paper:    (52)
+      equal:    yes
+[44] number of tight roots with coefficient 0  (paper.md line 244)
+      computed: 20
+      paper:    20
+      equal:    yes
+-- 3. the lattice L_m = Z[zeta_m] = Z^phi in the power basis (paper.md 21), d, alpha, h
+   every d >= 2 that divides a positive and a negative entry of a: (2)
+[45] (H3) the paper's d, and that list  (paper.md line 53)
+      left:     2
+      right:    (2)
+      left in right holds: yes
+[46] d in Section 5  (paper.md line 131)
+      computed: 2
+      paper:    2
+      equal:    yes
+   positive entries divisible by d at (18, 59), negative ones at (52)
+   c_w = (a_w mod d)/d: 1:1/2 8:1/2 9:0 10:1/2 11:1/2 12:0 14:0 15:0 18:0 20:1/2 23:1/2 24:1/2 29:0 32:1/2 34:1/2 35:0 39:1/2 40:0 42:0 47:0 48:1/2 49:0 51:1/2 52:0 54:0 57:0 59:0 60:1/2 61:1/2 62:0 63:0 67:1/2 68:1/2 73:1/2 75:0 79:0 80:1/2 85:0 86:1/2 87:1/2 88:1/2 90:1/2 91:1/2 92:0 97:1/2 98:1/2 100:0 101:1/2 103:0
+[47] h = sum of c_w, and the table's h  (paper.md line 135)
+      computed: 13
+      paper:    13
+      equal:    yes
+[48] h, and the paper's number  (paper.md line 55)
+      computed: 13
+      paper:    13
+      equal:    yes
+[49] h, and the paper's number  (paper.md line 55)
+      computed: 13
+      paper:    13
+      equal:    yes
+[50] h, and the paper's number  (paper.md line 57)
+      computed: 13
+      paper:    13
+      equal:    yes
+[51] h, and the paper's number  (paper.md line 15)
+      computed: 13
+      paper:    13
+      equal:    yes
+[52] h, and the paper's number  (paper.md line 15)
+      computed: 13
+      paper:    13
+      equal:    yes
+[53] h, and the paper's number  (paper.md line 27)
+      computed: 13
+      paper:    13
+      equal:    yes
+[54] h, and the paper's number  (paper.md line 27)
+      computed: 13
+      paper:    13
+      equal:    yes
+[55] h, and the paper's number  (paper.md line 166)
+      computed: 13
+      paper:    13
+      equal:    yes
+[56] h, and the paper's number  (paper.md line 166)
+      computed: 13
+      paper:    13
+      equal:    yes
+[57] h, and the paper's number  (paper.md line 164)
+      computed: 13
+      paper:    13
+      equal:    yes
+[58] h is positive  (paper.md line 43)
+      left:     13
+      right:    0
+      left > right holds: yes
+[59] denominator of h  (paper.md line 43)
+      computed: 1
+      paper:    1
+      equal:    yes
+   alpha = sum of c_w w, power basis: (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+[60] alpha in L_m: largest denominator of its coordinates  (paper.md line 43)
+      computed: 1
+      paper:    1
+      equal:    yes
+[61] largest denominator of (r_w - a_w)/d  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+[62] sum of ((r_w - a_w)/d) w, and alpha  (paper.md line 45)
+      computed: (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      paper:    (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      equal:    yes
+[63] sum of (r_w - a_w)/d, and h  (paper.md line 45)
+      computed: 13
+      paper:    13
+      equal:    yes
+[64] alpha in hF: smallest c_w >= 0 (c_w supported on S, sum h)  (paper.md line 45)
+      left:     0
+      right:    0
+      left >= right holds: yes
+[65] alpha/h is a convex combination of S: sum of c_w/h  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+[66] y(alpha), from the coordinates of alpha, and h  (paper.md line 45)
+      computed: 13
+      paper:    13
+      equal:    yes
+[67] alpha, and Appendix A's alpha  (paper.md line 256)
+      computed: (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      paper:    (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      equal:    yes
+[68] y(alpha)  (paper.md line 55)
+      computed: 13
+      paper:    13
+      equal:    yes
+[69] 2 y(alpha)  (paper.md line 162)
+      computed: 26
+      paper:    26
+      equal:    yes
+[70] number of odd entries  (paper.md line 55)
+      computed: 26
+      paper:    26
+      equal:    yes
+[71] absolute values of the odd entries  (paper.md line 55)
+      computed: (1)
+      paper:    (1)
+      equal:    yes
+[72] Proposition 1's alpha (coefficient times the sum of the odd entries' roots), and alpha  (paper.md line 55)
+      computed: (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      paper:    (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      equal:    yes
+[73] (d, c_w on the odd entries, c_w elsewhere)  (paper.md line 57)
+      computed: (2, (1/2), (0))
+      paper:    (2, (1/2), (0))
+      equal:    yes
+[74] the integer combination of the text (sum over a_w = 1, then ((1, 18), (1, 59), (-1, 52))), and alpha  (paper.md line 59)
+      computed: (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      paper:    (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      equal:    yes
+-- 3b. no decomposition into h lattice points of C_m
+   size of an exhaustive search: multisets of 13 of the 106 lattice points (roots and 0): 69566517009302868; of 13 of the 49 tight roots: 6566222272575
+   NOT SEARCHED (too large). What follows is the paper's CERTIFICATE, checked step by step.
+   step 1 [cited, not computed]: the lattice points of C_m are the roots and 0 (paper.md 47, Corollary 9 of [BH06])
+   step 2: a sum of h lattice points equal to alpha has total y = h, each term at most 1
+[75] largest y on the roots outside S and on 0, and 1 (so every term is in S)  (paper.md line 33)
+      left:     1/2
+      right:    1
+      left < right holds: yes
+[76] y(alpha) = h  (paper.md line 33)
+      computed: 13
+      paper:    13
+      equal:    yes
+   step 3: all rational n on S with sum of n_w w = alpha, by elimination (matrix 48 x 50)
+[77] the system has a solution  (paper.md line 45)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[78] free parameters of the solution  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+   particular solution p: 1:0 8:1 9:0 10:1 11:1 12:0 14:0 15:0 18:-1 20:0 23:1 24:0 29:0 32:1 34:1 35:0 39:0 40:0 42:0 47:0 48:0 49:0 51:1 52:1 54:0 57:0 59:-1 60:0 61:0 62:0 63:0 67:1 68:1 73:1 75:0 79:0 80:0 85:0 86:1 87:1 88:0 90:0 91:0 92:0 97:1 98:1 100:0 101:0 103:0
+[79] sum of p_w w, and alpha  (paper.md line 45)
+      computed: (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      paper:    (-2, -1, 0, 0, 0, 2, 3, 2, 1, 0, 0, -1, -2, -2, -1, -2, -2, -1, 1, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, -2, -2, -1, -1, -1, -1, 0, 1, 0, 2, 3, 3, 1, 0, 0, -2, -3, -2)
+      equal:    yes
+   step 4: n = p + t a >= 0; bound on t from each entry
+   w=1: 0 + (1) t >= 0 gives t >= 0
+   w=8: 1 + (-1) t >= 0 gives t <= 1
+   w=9: n_w = 0 for every t
+   w=10: 1 + (-1) t >= 0 gives t <= 1
+   w=11: 1 + (-1) t >= 0 gives t <= 1
+   w=12: n_w = 0 for every t
+   w=14: n_w = 0 for every t
+   w=15: n_w = 0 for every t
+   w=18: -1 + (2) t >= 0 gives t >= 1/2
+   w=20: 0 + (1) t >= 0 gives t >= 0
+   w=23: 1 + (-1) t >= 0 gives t <= 1
+   w=24: 0 + (1) t >= 0 gives t >= 0
+   w=29: n_w = 0 for every t
+   w=32: 1 + (-1) t >= 0 gives t <= 1
+   w=34: 1 + (-1) t >= 0 gives t <= 1
+   w=35: n_w = 0 for every t
+   w=39: 0 + (1) t >= 0 gives t >= 0
+   w=40: n_w = 0 for every t
+   w=42: n_w = 0 for every t
+   w=47: n_w = 0 for every t
+   w=48: 0 + (1) t >= 0 gives t >= 0
+   w=49: n_w = 0 for every t
+   w=51: 1 + (-1) t >= 0 gives t <= 1
+   w=52: 1 + (-2) t >= 0 gives t <= 1/2
+   w=54: n_w = 0 for every t
+   w=57: n_w = 0 for every t
+   w=59: -1 + (2) t >= 0 gives t >= 1/2
+   w=60: 0 + (1) t >= 0 gives t >= 0
+   w=61: 0 + (1) t >= 0 gives t >= 0
+   w=62: n_w = 0 for every t
+   w=63: n_w = 0 for every t
+   w=67: 1 + (-1) t >= 0 gives t <= 1
+   w=68: 1 + (-1) t >= 0 gives t <= 1
+   w=73: 1 + (-1) t >= 0 gives t <= 1
+   w=75: n_w = 0 for every t
+   w=79: n_w = 0 for every t
+   w=80: 0 + (1) t >= 0 gives t >= 0
+   w=85: n_w = 0 for every t
+   w=86: 1 + (-1) t >= 0 gives t <= 1
+   w=87: 1 + (-1) t >= 0 gives t <= 1
+   w=88: 0 + (1) t >= 0 gives t >= 0
+   w=90: 0 + (1) t >= 0 gives t >= 0
+   w=91: 0 + (1) t >= 0 gives t >= 0
+   w=92: n_w = 0 for every t
+   w=97: 1 + (-1) t >= 0 gives t <= 1
+   w=98: 1 + (-1) t >= 0 gives t <= 1
+   w=100: n_w = 0 for every t
+   w=101: 0 + (1) t >= 0 gives t >= 0
+   w=103: n_w = 0 for every t
+[80] smallest n_w on the entries that do not depend on t  (paper.md line 45)
+      left:     0
+      right:    0
+      left >= right holds: yes
+   t lies in [1/2, 1/2]
+[81] the interval for t is one point: lower end, upper end  (paper.md line 45)
+      computed: 1/2
+      paper:    1/2
+      equal:    yes
+   step 5: search over the remaining candidates, size 1
+   the only nonnegative rational solution n: 1:1/2 8:1/2 9:0 10:1/2 11:1/2 12:0 14:0 15:0 18:0 20:1/2 23:1/2 24:1/2 29:0 32:1/2 34:1/2 35:0 39:1/2 40:0 42:0 47:0 48:1/2 49:0 51:1/2 52:0 54:0 57:0 59:0 60:1/2 61:1/2 62:0 63:0 67:1/2 68:1/2 73:1/2 75:0 79:0 80:1/2 85:0 86:1/2 87:1/2 88:1/2 90:1/2 91:1/2 92:0 97:1/2 98:1/2 100:0 101:1/2 103:0
+[82] n, and c  (paper.md line 45)
+      computed: 1:1/2 8:1/2 9:0 10:1/2 11:1/2 12:0 14:0 15:0 18:0 20:1/2 23:1/2 24:1/2 29:0 32:1/2 34:1/2 35:0 39:1/2 40:0 42:0 47:0 48:1/2 49:0 51:1/2 52:0 54:0 57:0 59:0 60:1/2 61:1/2 62:0 63:0 67:1/2 68:1/2 73:1/2 75:0 79:0 80:1/2 85:0 86:1/2 87:1/2 88:1/2 90:1/2 91:1/2 92:0 97:1/2 98:1/2 100:0 101:1/2 103:0
+      paper:    1:1/2 8:1/2 9:0 10:1/2 11:1/2 12:0 14:0 15:0 18:0 20:1/2 23:1/2 24:1/2 29:0 32:1/2 34:1/2 35:0 39:1/2 40:0 42:0 47:0 48:1/2 49:0 51:1/2 52:0 54:0 57:0 59:0 60:1/2 61:1/2 62:0 63:0 67:1/2 68:1/2 73:1/2 75:0 79:0 80:1/2 85:0 86:1/2 87:1/2 88:1/2 90:1/2 91:1/2 92:0 97:1/2 98:1/2 100:0 101:1/2 103:0
+      equal:    yes
+[83] sum of n_w, and h  (paper.md line 45)
+      computed: 13
+      paper:    13
+      equal:    yes
+   entries of n that are not integers: 26, at (1, 8, 10, 11, 20, 23, 24, 32, 34, 39, 48, 51, 60, 61, 67, 68, 73, 80, 86, 87, 88, 90, 91, 97, 98, 101)
+[84] number of non-integer entries of n is positive, so no decomposition exists  (paper.md line 45)
+      left:     26
+      right:    0
+      left > right holds: yes
+   step 6: Lemma E's own argument, entry by entry
+[85] c_w at the entry 2 of a, w = 18  (paper.md line 45)
+      computed: 0
+      paper:    0
+      equal:    yes
+[86] c_w at the entry -2 of a, w = 52  (paper.md line 45)
+      computed: 0
+      paper:    0
+      equal:    yes
+[87] some entry of a is not divisible by d  (paper.md line 45)
+      computed: yes
+      paper:    yes
+      equal:    yes
+
+======================================================================
+SUMMARY
+facet: 87 comparisons, 0 not equal: all equal
+cited and not computed in every row: Phi_m irreducible, every root a vertex, lattice points of C_m are the roots and 0 (H1)
+exit code 0

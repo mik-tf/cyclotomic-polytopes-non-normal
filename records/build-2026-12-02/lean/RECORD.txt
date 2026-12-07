@@ -1,0 +1,98 @@
+ 16:13:23 up 4 days, 21:48, 37 users,  load average: 1.19, 0.66, 1.02
+paper commit b712f43831e58e353f0e68d8d728c9d5049a7c17
+start 2026-12-02T16:13:23Z
+bundle sha256 50aaa1fb2504a1cd85531eeae55147881e4deb8f36990492074f3d7f038124b6 (expected 50aaa1fb2504a1cd85531eeae55147881e4deb8f36990492074f3d7f038124b6)
+step clone exit 0
+step checkout exit 0
+HEAD b712f43831e58e353f0e68d8d728c9d5049a7c17
+git status clean
+lean-toolchain file: leanprover/lean4:v4.36.0
+toolchain line: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake line: Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+lake-manifest.json sha256 14a14d36c925a5afb8643f6cbf4f5430a07c890027afe2c493a5eb48e3dba86a
+sha256 of the sources before the build: 4d58d65f7dfeb49630320fae54812c964931136b25c71c3c7c8b84b586b98293 (list in src.sha256.before)
+package mathlib: HEAD fc4f59e577feb1a4956671bc04ac18aaaf8cd842 ok, clean, hash 1a44e3c8fcc822464f84aa1538404af96e5755a15d0df02044f9042e89b15224
+package plausible: HEAD 054b228ce0ac61d767c6e71ba73a24728f191b72 ok, clean, hash 43412351dae6c8ee5ab5d3238b65ab291a4fb44a70ad0050e87ebd4eb58c7b64
+package LeanSearchClient: HEAD 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9 ok, clean, hash 2596d43a5a72707b82d13435e478401910d6ccc82b4c677dc33dd37acd6468cc
+package importGraph: HEAD 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0 ok, clean, hash dd53a4303bf6583a58f5d5b4d812d35d29dbb391c1b4f72ed693048018b730bd
+package proofwidgets: HEAD 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203 ok, clean, hash 1eaa82125e06f34e3049daee182094e8ed86947022c619056c5ff708499aeef8
+package aesop: HEAD 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a ok, clean, hash d138084f9d91008a697c1137769a9e01a6176dca4bcd228673ab19133083ec02
+package Qq: HEAD ff055a2fcc835935e0ae607339b455a5f5896b4b ok, clean, hash 4b8cf9fb113225c099114a8b663af756d594b7034915527691f79c386e03af71
+package batteries: HEAD b4b25a3886a16daacaf6615c2eea7170a6e8f458 ok, clean, hash ccf143af8b2ece5ffacc8369bbe397aa882458610d0ce4997554230e92917e03
+package Cli: no .lake/build, accepted: no import line names it (textual) in the project or in any built module of the other packages
+package Cli: HEAD 50810f72af7618bee62fe9800dc26e806c188703 ok, clean, hash 0f4fd98ccb097e1c9ca94f6599b8668bbb6e1d1a53417381a758e48533799cd9
+step copy mathlib (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of mathlib: HEAD ok, clean, hash equal
+step copy plausible (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of plausible: HEAD ok, clean, hash equal
+step copy LeanSearchClient (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of LeanSearchClient: HEAD ok, clean, hash equal
+step copy importGraph (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of importGraph: HEAD ok, clean, hash equal
+step copy proofwidgets (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of proofwidgets: HEAD ok, clean, hash equal
+step copy aesop (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of aesop: HEAD ok, clean, hash equal
+step copy Qq (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of Qq: HEAD ok, clean, hash equal
+step copy batteries (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of batteries: HEAD ok, clean, hash equal
+step copy Cli (cp -a, .git and .lake/build, if any, inside the copy) exit 0
+copy of Cli: HEAD ok, clean, hash equal
+memory.peak before build: 7232864256
+step no-build check of Mathlib exit 0
+step lake build CyclotomicNormality started 2026-12-02T16:20:11Z
+step lake build CyclotomicNormality exit 0 ended 2026-12-02T16:28:00Z
+memory.peak after build (own cgroup, since its creation, includes the package copy and hashing): 12531638272
+	Maximum resident set size (kbytes): 10818268 (largest single process, /usr/bin/time -v)
+oom_kill events before 0 after 0
+lake lines: project modules Built 7 Building 0; other modules Built 0 Building 0
+lake lines that look like a fetch or update: 0
+step lake env lean AxiomCheck.lean exit 0
+manifest unchanged by the build
+sources unchanged by the build
+git status of the clone clean after the build
+package mathlib after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+package plausible after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+package LeanSearchClient after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+package importGraph after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+package proofwidgets after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+package aesop after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+package Qq after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+package batteries after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+package Cli after the build: earlier tree and copy unchanged (HEAD, hash, clean)
+sha256 of every source file of the project (git ls-files):
+f708811465f4c4c415841e1c2fefd185a9646c215bac7a1ef451486143b472a8  .gitignore
+d1707917a38563ad471e19ed81cf65f2650a7806d0716b3452d2e788cc61ef97  AxiomCheck.lean
+58ceaa2a0ec5792e920bc8c96e54d8e2ad9598a6c2863e5857d9e339d77e759a  CyclotomicNormality/Bridge.lean
+1dbc088bf55966d9f900f61310430f07becba9475574db3ea7d0eb35c274704b  CyclotomicNormality/Data.lean
+6ba90fa961852a60d852f01ba0a865e624d2dfe1969cc8132620b56a6b8c7649  CyclotomicNormality/Defs.lean
+f449eb92d9c1e5f7e036506d9393a8d011484f7a949f34277a114ea649915f10  CyclotomicNormality/Facts.lean
+fdb8dff436f5caab37622d07dc1820e9476be5da04aae7c89799e8a8d60420b5  CyclotomicNormality/Final.lean
+7cd76d19c57eae3a0bcc6cf4c0f52cc3a3654b82521e9524ef65861877889e55  CyclotomicNormality/Kron.lean
+8f04f36215c093f9b744f70169821bf89a52d143edf06d3fa41148b975729a7b  CyclotomicNormality/Main.lean
+764e2b90f49705965f8e48be957b652c221cc32f4413e64e672def3b3c9a7f84  README.md
+bf9e62d89f42b153d83f4b08b99485bab8de98147322d5d0c55b5495999950fc  gen_data.py
+14a14d36c925a5afb8643f6cbf4f5430a07c890027afe2c493a5eb48e3dba86a  lake-manifest.json
+8e061c49fa7280902456e359fff89e2789803bc3922dac68849662bfa72ce3f8  lakefile.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+sha256 of every .olean, .olean.server, .olean.private, .ilean and .ir of the project's own .lake/build (files present, not a count of what was built):
+30546742a70243319f80cbad4bd15ae6fc78db18020bd537ffda15e1ad45896e  .lake/build/lib/lean/CyclotomicNormality/Bridge.ilean
+975674bf9aea9ab9c967ce8fa84ccc2926424c869a79ec025983922f6843d04e  .lake/build/lib/lean/CyclotomicNormality/Bridge.olean
+afaaf9a26fd3c4ff0357834daf224bda47b5b034c7ab5d9c3d82ba9aa8608ace  .lake/build/lib/lean/CyclotomicNormality/Data.ilean
+82fe3425e21157b80322edc0a1e104038c8cd0927e22676b18fb0f7a4e978444  .lake/build/lib/lean/CyclotomicNormality/Data.olean
+f3e86c9b3f599d42782436aff35ef168eec77b4f133e48e9ccdaddaed59008ec  .lake/build/lib/lean/CyclotomicNormality/Defs.ilean
+62b5e1fa4d1cd073d0823857a73598f3eaf8ee8ebf2b4e04da524e72a5f47f6b  .lake/build/lib/lean/CyclotomicNormality/Defs.olean
+e390fc2d6d9b4dbaa40457e13613cf0c4734d312a4a11c57dcc8e98d86b85117  .lake/build/lib/lean/CyclotomicNormality/Facts.ilean
+691fc4c93cb6820f58d63b61a3e0fe02c09267245cfe460176c4ce50f9e76b96  .lake/build/lib/lean/CyclotomicNormality/Facts.olean
+0bfd686508c7db2551968b5bbdd10c039ef5a453f5f5b92e869847d8469beb5f  .lake/build/lib/lean/CyclotomicNormality/Final.ilean
+583b899ae4293dd388bef4a98ad2d9944d3caea624ad614f78f710bc9e57c8c4  .lake/build/lib/lean/CyclotomicNormality/Final.olean
+31217c48eb3019163a5f83c2345e8829bf6a8ea47cfce7ebc33dd4735a289ea7  .lake/build/lib/lean/CyclotomicNormality/Kron.ilean
+0807ca3b418f5c936de34d62b8c0812e9b9fbb864202e152492f168b904ac705  .lake/build/lib/lean/CyclotomicNormality/Kron.olean
+ef8beda61a53569d0468826379e9a6095bfd7c36dc2f00eea7d456fef397be58  .lake/build/lib/lean/CyclotomicNormality/Main.ilean
+77a676742cbee9f746a0d686d883a0da278971fb90148db40890870514dcd8d5  .lake/build/lib/lean/CyclotomicNormality/Main.olean
+project modules with lake's Built line: 7, expected 7
+no sorryAx, no sorry warning
+axioms.out: 10 axiom lines (expected 10); names seen: Classical.choice Quot.sound propext 
+axioms within propext, Classical.choice, Quot.sound (by script; read axioms.out)
+end 2026-12-02T16:30:16Z exit 0, oom_kill 0

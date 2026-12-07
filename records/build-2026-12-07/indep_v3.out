@@ -1,0 +1,16 @@
+simplex drop root 1: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 18: normalized vol 2, group size 2, box levels [Fraction(0, 1), Fraction(13, 1)], non-vertex level-1 pts 0
+simplex drop root 20: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 24: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 39: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 48: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 59: normalized vol 2, group size 2, box levels [Fraction(0, 1), Fraction(13, 1)], non-vertex level-1 pts 0
+simplex drop root 60: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 61: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 80: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 88: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 90: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 91: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+simplex drop root 101: normalized vol 1, group size 1, box levels [Fraction(0, 1)], non-vertex level-1 pts 0
+non-vertex lattice points in F found: 0
+sum of normalized volumes = vol(F) check vs a: 16

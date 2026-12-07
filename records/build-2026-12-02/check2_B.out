@@ -1,0 +1,682 @@
+check2.py sha256: 14600df7fa89d01c3ce7409d9b5f839f9b07dc56ecb7da659224a5c58e9fe1e3
+data file sha256: 81a690dcbecbcfd1582fd3f305730fe2bfd9868e432c2215c8cc166eab61606b
+Python: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+rows to do: B (m = 105)
+
+======================================================================
+ROW B: m = 105, record of Appendix A at line 262, table row at line 136, |S| = 30, h = 14 (paper)
+-- 1a. m, Phi_m, the points
+   m = 105, prime factors (trial division) (3, 5, 7)
+[1] m is odd  (paper.md line 25)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[2] number of distinct primes of m is at least 3  (paper.md line 25)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[3] 3 | m or 385 | m (remainders 0, 105)  (paper.md line 25)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[4] primes of m, and the table's  (paper.md line 136)
+      computed: (3, 5, 7)
+      paper:    (3, 5, 7)
+      equal:    yes
+   Phi_m by exact division, coefficients from x^0: (1, 1, 1, 0, 0, -1, -1, -2, -1, -1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, -1, 0, -1, 0, -1, 0, -1, 0, -1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, -1, -1, -2, -1, -1, 0, 0, 1, 1, 1)
+[5] degree of Phi_m, and phi(m) = product of (p-1)p^(e-1)  (paper.md line 21)
+      computed: 48
+      paper:    48
+      equal:    yes
+[6] Moebius identity: Phi_m times product of (x^(m/d)-1) over mu(d)=-1, against product over mu(d)=1  (paper.md line 161)
+      computed: (1, 0, 0, -1, 0, -1, 0, -1, 1, 0, 1, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 1, 0, 1, -1, 0, -1, 0, -1, 0, 0, 1)
+      paper:    (1, 0, 0, -1, 0, -1, 0, -1, 1, 0, 1, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 1, 0, 1, -1, 0, -1, 0, -1, 0, 0, 1)
+      equal:    yes
+[7] x^m mod Phi_m is 1  (paper.md line 161)
+      computed: (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[8] x^0..x^(phi-1) are the unit vectors (so the roots generate L_m = Z^phi)  (paper.md line 21)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[9] number of distinct points x^k mod Phi_m, k = 0..m-1  (paper.md line 21)
+      computed: 105
+      paper:    105
+      equal:    yes
+   [not computed: Phi_m is irreducible (classical); every root is a vertex of C_m (paper.md 33, 190, cited)]
+-- 1b. the functional (a table on the box 3 x 5 x 7, divided by 7)
+[10] sizes of the box are the primes of m, the first is the smallest  (paper.md line 49)
+      computed: (3, 5, 7)
+      paper:    (3, 5, 7)
+      equal:    yes
+[11] sizes of the box, Appendix A against the text  (paper.md line 121)
+      computed: (3, 5, 7)
+      paper:    (3, 5, 7)
+      equal:    yes
+[12] m in the text  (paper.md line 121)
+      computed: 105
+      paper:    105
+      equal:    yes
+[13] (m, m/n1, m/n2, m/n3), and the root of the cell (i, j, l)  (paper.md line 236)
+      computed: (105, 35, 21, 15)
+      paper:    (105, 35, 21, 15)
+      equal:    yes
+[14] cells to exponents is a bijection: number of exponents hit  (paper.md line 49)
+      computed: 105
+      paper:    105
+      equal:    yes
+   the functional is fixed by its values on the power basis, read from the table; on every root:
+   k=0 cell=(0, 0, 0)  functional -3/7  table -3/7  equal yes
+   k=1 cell=(2, 1, 1)  functional 1  table 1  equal yes
+   k=2 cell=(1, 2, 2)  functional 1  table 1  equal yes
+   k=3 cell=(0, 3, 3)  functional 1  table 1  equal yes
+   k=4 cell=(2, 4, 4)  functional -5/7  table -5/7  equal yes
+   k=5 cell=(1, 0, 5)  functional 1  table 1  equal yes
+   k=6 cell=(0, 1, 6)  functional -8/7  table -8/7  equal yes
+   k=7 cell=(2, 2, 0)  functional -1  table -1  equal yes
+   k=8 cell=(1, 3, 1)  functional -5/7  table -5/7  equal yes
+   k=9 cell=(0, 4, 2)  functional 4/7  table 4/7  equal yes
+   k=10 cell=(2, 0, 3)  functional 2/7  table 2/7  equal yes
+   k=11 cell=(1, 1, 4)  functional 0  table 0  equal yes
+   k=12 cell=(0, 2, 5)  functional -9/7  table -9/7  equal yes
+   k=13 cell=(2, 3, 6)  functional -1/7  table -1/7  equal yes
+   k=14 cell=(1, 4, 0)  functional 5/7  table 5/7  equal yes
+   k=15 cell=(0, 0, 1)  functional 3/7  table 3/7  equal yes
+   k=16 cell=(2, 1, 2)  functional -6/7  table -6/7  equal yes
+   k=17 cell=(1, 2, 3)  functional -1  table -1  equal yes
+   k=18 cell=(0, 3, 4)  functional 0  table 0  equal yes
+   k=19 cell=(2, 4, 5)  functional 1  table 1  equal yes
+   k=20 cell=(1, 0, 6)  functional -5/7  table -5/7  equal yes
+   k=21 cell=(0, 1, 0)  functional 4/7  table 4/7  equal yes
+   k=22 cell=(2, 2, 1)  functional -11/7  table -11/7  equal yes
+   k=23 cell=(1, 3, 2)  functional 0  table 0  equal yes
+   k=24 cell=(0, 4, 3)  functional 1  table 1  equal yes
+   k=25 cell=(2, 0, 4)  functional 1  table 1  equal yes
+   k=26 cell=(1, 1, 5)  functional 1  table 1  equal yes
+   k=27 cell=(0, 2, 6)  functional 1  table 1  equal yes
+   k=28 cell=(2, 3, 0)  functional 1  table 1  equal yes
+   k=29 cell=(1, 4, 1)  functional 5/7  table 5/7  equal yes
+   k=30 cell=(0, 0, 2)  functional 1  table 1  equal yes
+   k=31 cell=(2, 1, 3)  functional 1  table 1  equal yes
+   k=32 cell=(1, 2, 4)  functional -11/7  table -11/7  equal yes
+   k=33 cell=(0, 3, 5)  functional 2/7  table 2/7  equal yes
+   k=34 cell=(2, 4, 6)  functional 5/7  table 5/7  equal yes
+   k=35 cell=(1, 0, 0)  functional -2/7  table -2/7  equal yes
+   k=36 cell=(0, 1, 1)  functional 1  table 1  equal yes
+   k=37 cell=(2, 2, 2)  functional 1  table 1  equal yes
+   k=38 cell=(1, 3, 3)  functional 2/7  table 2/7  equal yes
+   k=39 cell=(0, 4, 4)  functional -2/7  table -2/7  equal yes
+   k=40 cell=(2, 0, 5)  functional -2/7  table -2/7  equal yes
+   k=41 cell=(1, 1, 6)  functional 1  table 1  equal yes
+   k=42 cell=(0, 2, 0)  functional 6/7  table 6/7  equal yes
+   k=43 cell=(2, 3, 1)  functional 1  table 1  equal yes
+   k=44 cell=(1, 4, 2)  functional -1  table -1  equal yes
+   k=45 cell=(0, 0, 3)  functional -5/7  table -5/7  equal yes
+   k=46 cell=(2, 1, 4)  functional -2/7  table -2/7  equal yes
+   k=47 cell=(1, 2, 5)  functional 1  table 1  equal yes
+   k=48 cell=(0, 3, 6)  functional 3/7  table 3/7  equal yes
+   k=49 cell=(2, 4, 0)  functional -12/7  table -12/7  equal yes
+   k=50 cell=(1, 0, 1)  functional 1  table 1  equal yes
+   k=51 cell=(0, 1, 2)  functional -1/7  table -1/7  equal yes
+   k=52 cell=(2, 2, 3)  functional 5/7  table 5/7  equal yes
+   k=53 cell=(1, 3, 4)  functional 1  table 1  equal yes
+   k=54 cell=(0, 4, 5)  functional 5/7  table 5/7  equal yes
+   k=55 cell=(2, 0, 6)  functional -2/7  table -2/7  equal yes
+   k=56 cell=(1, 1, 0)  functional -11/7  table -11/7  equal yes
+   k=57 cell=(0, 2, 1)  functional 4/7  table 4/7  equal yes
+   k=58 cell=(2, 3, 2)  functional -4/7  table -4/7  equal yes
+   k=59 cell=(1, 4, 3)  functional -2/7  table -2/7  equal yes
+   k=60 cell=(0, 0, 4)  functional -4/7  table -4/7  equal yes
+   k=61 cell=(2, 1, 5)  functional -2  table -2  equal yes
+   k=62 cell=(1, 2, 6)  functional -4/7  table -4/7  equal yes
+   k=63 cell=(0, 3, 0)  functional -2  table -2  equal yes
+   k=64 cell=(2, 4, 1)  functional 1  table 1  equal yes
+   k=65 cell=(1, 0, 2)  functional -1  table -1  equal yes
+   k=66 cell=(0, 1, 3)  functional -11/7  table -11/7  equal yes
+   k=67 cell=(2, 2, 4)  functional 1  table 1  equal yes
+   k=68 cell=(1, 3, 5)  functional -9/7  table -9/7  equal yes
+   k=69 cell=(0, 4, 6)  functional -9/7  table -9/7  equal yes
+   k=70 cell=(2, 0, 0)  functional 5/7  table 5/7  equal yes
+   k=71 cell=(1, 1, 1)  functional -2  table -2  equal yes
+   k=72 cell=(0, 2, 2)  functional -2  table -2  equal yes
+   k=73 cell=(2, 3, 3)  functional -9/7  table -9/7  equal yes
+   k=74 cell=(1, 4, 4)  functional 1  table 1  equal yes
+   k=75 cell=(0, 0, 5)  functional -5/7  table -5/7  equal yes
+   k=76 cell=(2, 1, 6)  functional 1/7  table 1/7  equal yes
+   k=77 cell=(1, 2, 0)  functional 1/7  table 1/7  equal yes
+   k=78 cell=(0, 3, 1)  functional -2/7  table -2/7  equal yes
+   k=79 cell=(2, 4, 2)  functional 3/7  table 3/7  equal yes
+   k=80 cell=(1, 0, 3)  functional 3/7  table 3/7  equal yes
+   k=81 cell=(0, 1, 4)  functional 2/7  table 2/7  equal yes
+   k=82 cell=(2, 2, 5)  functional 2/7  table 2/7  equal yes
+   k=83 cell=(1, 3, 6)  functional -2/7  table -2/7  equal yes
+   k=84 cell=(0, 4, 0)  functional 1  table 1  equal yes
+   k=85 cell=(2, 0, 1)  functional -10/7  table -10/7  equal yes
+   k=86 cell=(1, 1, 2)  functional 1  table 1  equal yes
+   k=87 cell=(0, 2, 3)  functional 2/7  table 2/7  equal yes
+   k=88 cell=(2, 3, 4)  functional -1  table -1  equal yes
+   k=89 cell=(1, 4, 5)  functional -12/7  table -12/7  equal yes
+   k=90 cell=(0, 0, 6)  functional 1  table 1  equal yes
+   k=91 cell=(2, 1, 0)  functional 1  table 1  equal yes
+   k=92 cell=(1, 2, 1)  functional 1  table 1  equal yes
+   k=93 cell=(0, 3, 2)  functional 4/7  table 4/7  equal yes
+   k=94 cell=(2, 4, 3)  functional -5/7  table -5/7  equal yes
+   k=95 cell=(1, 0, 4)  functional -3/7  table -3/7  equal yes
+   k=96 cell=(0, 1, 5)  functional 1  table 1  equal yes
+   k=97 cell=(2, 2, 6)  functional -3/7  table -3/7  equal yes
+   k=98 cell=(1, 3, 0)  functional 1  table 1  equal yes
+   k=99 cell=(0, 4, 1)  functional -12/7  table -12/7  equal yes
+   k=100 cell=(2, 0, 2)  functional 0  table 0  equal yes
+   k=101 cell=(1, 1, 3)  functional 4/7  table 4/7  equal yes
+   k=102 cell=(0, 2, 4)  functional 4/7  table 4/7  equal yes
+   k=103 cell=(2, 3, 5)  functional 1  table 1  equal yes
+   k=104 cell=(1, 4, 6)  functional 4/7  table 4/7  equal yes
+[15] number of roots where functional and table agree  (paper.md line 131)
+      computed: 105
+      paper:    105
+      equal:    yes
+[16] line sums, axis 1 (one per (j, l))  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[17] line sums, axis 2 (one per (i, l))  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[18] line sums, axis 3 (one per (i, j))  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[19] Lemma T's bound: min y >= -(p-1), p the first size  (paper.md line 109)
+      left:     -2
+      right:    -2
+      left >= right holds: yes
+[20] [min y, max y], and the paper's interval (the maximum is 1; the table's minimum is checked below)  (paper.md line 121)
+      computed: (-2, 1)
+      paper:    (-2, 1)
+      equal:    yes
+-- 1c. maximum, tight set
+[21] maximum of y (the normalisation max = 1)  (paper.md line 131)
+      computed: 1
+      paper:    1
+      equal:    yes
+[22] minimum of y, and the table's  (paper.md line 136)
+      computed: -2
+      paper:    -2
+      equal:    yes
+   tight set computed, exponents: (1, 2, 3, 5, 19, 24, 25, 26, 27, 28, 30, 31, 36, 37, 41, 43, 47, 50, 53, 64, 67, 74, 84, 86, 90, 91, 92, 96, 98, 103)
+   tight set computed, cells: ((2, 1, 1), (1, 2, 2), (0, 3, 3), (1, 0, 5), (2, 4, 5), (0, 4, 3), (2, 0, 4), (1, 1, 5), (0, 2, 6), (2, 3, 0), (0, 0, 2), (2, 1, 3), (0, 1, 1), (2, 2, 2), (1, 1, 6), (2, 3, 1), (1, 2, 5), (1, 0, 1), (1, 3, 4), (2, 4, 1), (2, 2, 4), (1, 4, 4), (0, 4, 0), (1, 1, 2), (0, 0, 6), (2, 1, 0), (1, 2, 1), (0, 1, 5), (1, 3, 0), (2, 3, 5))
+[23] S = {y = 1}, and the paper's S  (paper.md line 284)
+      computed: (1, 2, 3, 5, 19, 24, 25, 26, 27, 28, 30, 31, 36, 37, 41, 43, 47, 50, 53, 64, 67, 74, 84, 86, 90, 91, 92, 96, 98, 103)
+      paper:    (1, 2, 3, 5, 19, 24, 25, 26, 27, 28, 30, 31, 36, 37, 41, 43, 47, 50, 53, 64, 67, 74, 84, 86, 90, 91, 92, 96, 98, 103)
+      equal:    yes
+[24] |S|, and the table's  (paper.md line 136)
+      computed: 30
+      paper:    30
+      equal:    yes
+[25] |S|, and the text's  (paper.md line 121)
+      computed: 30
+      paper:    30
+      equal:    yes
+[26] the origin is not in F: y(0) and 1  (paper.md line 33)
+      left:     0
+      right:    1
+      left != right holds: yes
+-- 2. rank of S and the relations (matrix 48 x 30)
+[27] rank of S (fraction-free elimination), and |S|-1 (the paper states no rank for this row)  (paper.md line 39)
+      computed: 29
+      paper:    29
+      equal:    yes
+[28] rank by the rational elimination of the transposed matrix agrees  (paper.md line 39)
+      computed: 29
+      paper:    29
+      equal:    yes
+[29] dimension of the relation space (H2)  (paper.md line 40)
+      computed: 1
+      paper:    1
+      equal:    yes
+   primitive generator computed: 1:2 2:-1 3:-1 5:-1 19:1 24:-1 25:-1 26:-2 27:1 28:1 30:1 31:1 36:1 37:-1 41:-1 43:1 47:-1 50:-1 53:1 64:1 67:-1 74:1 84:-1 86:-1 90:1 91:1 92:-1 96:-1 98:1 103:1
+   the paper's generator is the opposite one; the computed one is negated from here on
+[30] the relation a (up to the sign stated above)  (paper.md line 284)
+      computed: 1:-2 2:1 3:1 5:1 19:-1 24:1 25:1 26:2 27:-1 28:-1 30:-1 31:-1 36:-1 37:1 41:1 43:-1 47:1 50:1 53:-1 64:-1 67:1 74:-1 84:1 86:1 90:-1 91:-1 92:1 96:1 98:-1 103:-1
+      paper:    1:-2 2:1 3:1 5:1 19:-1 24:1 25:1 26:2 27:-1 28:-1 30:-1 31:-1 36:-1 37:1 41:1 43:-1 47:1 50:1 53:-1 64:-1 67:1 74:-1 84:1 86:1 90:-1 91:-1 92:1 96:1 98:-1 103:-1
+      equal:    yes
+[31] sum of a_w w in the power basis  (paper.md line 35)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[32] sum of a_w w with the paper's a  (paper.md line 284)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[33] gcd of the paper's a (primitive)  (paper.md line 40)
+      computed: 1
+      paper:    1
+      equal:    yes
+[34] sum of the entries of a  (paper.md line 35)
+      computed: 0
+      paper:    0
+      equal:    yes
+   support 30, multiplicities of the entries: -2:1 -1:14 1:14 2:1
+[35] set of entries of a, and Section 5's set  (paper.md line 131)
+      left:     {-2, -1, 1, 2}
+      right:    {-2, -1, 0, 1, 2}
+      left subset right holds: yes
+[36] set of nonzero entries of a, and the text's set  (paper.md line 121)
+      computed: {-2, -1, 1, 2}
+      paper:    {-2, -1, 1, 2}
+      equal:    yes
+   p(j,l) = a(0,j,l):                         ((0, 0, -1, 0, 0, 0, -1), (0, -1, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 0, -1), (0, 0, 0, 1, 0, 0, 0), (1, 0, 0, 1, 0, 0, 0))
+   q(i,l) = a(i,0,l)-a(0,0,l):                ((0, 0, 0, 0, 0, 0, 0), (0, 1, 1, 0, 0, 1, 1), (0, 0, 1, 0, 1, 0, 1))
+   c(i,j) = a(i,j,0)-a(0,j,0)-a(i,0,0)+a(0,0,0): ((0, 0, 0, 0, 0), (0, 0, 0, -1, -1), (0, -1, 0, -1, -1))
+[37] cells where a(i,j,l) = p(j,l) + q(i,l) + c(i,j) fails (a is a sum of line indicators)  (paper.md line 49)
+      computed: ()
+      paper:    ()
+      equal:    yes
+-- 3. the lattice L_m = Z[zeta_m] = Z^phi in the power basis (paper.md 21), d, alpha, h
+   every d >= 2 that divides a positive and a negative entry of a: (2)
+[38] (H3) the paper's d, and that list  (paper.md line 121)
+      left:     2
+      right:    (2)
+      left in right holds: yes
+[39] d in Section 5  (paper.md line 131)
+      computed: 2
+      paper:    2
+      equal:    yes
+   positive entries divisible by d at (26), negative ones at (1)
+   c_w = (a_w mod d)/d: 1:0 2:1/2 3:1/2 5:1/2 19:1/2 24:1/2 25:1/2 26:0 27:1/2 28:1/2 30:1/2 31:1/2 36:1/2 37:1/2 41:1/2 43:1/2 47:1/2 50:1/2 53:1/2 64:1/2 67:1/2 74:1/2 84:1/2 86:1/2 90:1/2 91:1/2 92:1/2 96:1/2 98:1/2 103:1/2
+[40] h = sum of c_w, and the table's h  (paper.md line 136)
+      computed: 14
+      paper:    14
+      equal:    yes
+[41] h, and the paper's number  (paper.md line 121)
+      computed: 14
+      paper:    14
+      equal:    yes
+[42] h is positive  (paper.md line 43)
+      left:     14
+      right:    0
+      left > right holds: yes
+[43] denominator of h  (paper.md line 43)
+      computed: 1
+      paper:    1
+      equal:    yes
+   alpha = sum of c_w w, power basis: (-1, 2, 0, 3, -1, 4, -2, 1, -4, 1, -3, 0, -2, 1, -1, 0, 1, 0, 3, -1, 3, -3, 3, -4, 4, -3, 3, -3, 2, -4, 1, -1, 0, 0, 0, 2, 1, 3, -1, 3, -1, 2, -3, 1, -3, 0, -2, 2)
+[44] alpha in L_m: largest denominator of its coordinates  (paper.md line 43)
+      computed: 1
+      paper:    1
+      equal:    yes
+[45] largest denominator of (r_w - a_w)/d  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+[46] sum of ((r_w - a_w)/d) w, and alpha  (paper.md line 45)
+      computed: (-1, 2, 0, 3, -1, 4, -2, 1, -4, 1, -3, 0, -2, 1, -1, 0, 1, 0, 3, -1, 3, -3, 3, -4, 4, -3, 3, -3, 2, -4, 1, -1, 0, 0, 0, 2, 1, 3, -1, 3, -1, 2, -3, 1, -3, 0, -2, 2)
+      paper:    (-1, 2, 0, 3, -1, 4, -2, 1, -4, 1, -3, 0, -2, 1, -1, 0, 1, 0, 3, -1, 3, -3, 3, -4, 4, -3, 3, -3, 2, -4, 1, -1, 0, 0, 0, 2, 1, 3, -1, 3, -1, 2, -3, 1, -3, 0, -2, 2)
+      equal:    yes
+[47] sum of (r_w - a_w)/d, and h  (paper.md line 45)
+      computed: 14
+      paper:    14
+      equal:    yes
+[48] alpha in hF: smallest c_w >= 0 (c_w supported on S, sum h)  (paper.md line 45)
+      left:     0
+      right:    0
+      left >= right holds: yes
+[49] alpha/h is a convex combination of S: sum of c_w/h  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+[50] y(alpha), from the coordinates of alpha, and h  (paper.md line 45)
+      computed: 14
+      paper:    14
+      equal:    yes
+   [the paper prints no coordinates of alpha for this row: nothing to compare]
+-- 3b. no decomposition into h lattice points of C_m
+   size of an exhaustive search: multisets of 14 of the 106 lattice points (roots and 0): 591315394579074378; of 14 of the 30 tight roots: 78378960360
+   NOT SEARCHED (too large). What follows is the paper's CERTIFICATE, checked step by step.
+   step 1 [cited, not computed]: the lattice points of C_m are the roots and 0 (paper.md 47, Corollary 9 of [BH06])
+   step 2: a sum of h lattice points equal to alpha has total y = h, each term at most 1
+[51] largest y on the roots outside S and on 0, and 1 (so every term is in S)  (paper.md line 33)
+      left:     6/7
+      right:    1
+      left < right holds: yes
+[52] y(alpha) = h  (paper.md line 33)
+      computed: 14
+      paper:    14
+      equal:    yes
+   step 3: all rational n on S with sum of n_w w = alpha, by elimination (matrix 48 x 31)
+[53] the system has a solution  (paper.md line 45)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[54] free parameters of the solution  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+   particular solution p: 1:-1 2:1 3:1 5:1 19:0 24:1 25:1 26:1 27:0 28:0 30:0 31:0 36:0 37:1 41:1 43:0 47:1 50:1 53:0 64:0 67:1 74:0 84:1 86:1 90:0 91:0 92:1 96:1 98:0 103:0
+[55] sum of p_w w, and alpha  (paper.md line 45)
+      computed: (-1, 2, 0, 3, -1, 4, -2, 1, -4, 1, -3, 0, -2, 1, -1, 0, 1, 0, 3, -1, 3, -3, 3, -4, 4, -3, 3, -3, 2, -4, 1, -1, 0, 0, 0, 2, 1, 3, -1, 3, -1, 2, -3, 1, -3, 0, -2, 2)
+      paper:    (-1, 2, 0, 3, -1, 4, -2, 1, -4, 1, -3, 0, -2, 1, -1, 0, 1, 0, 3, -1, 3, -3, 3, -4, 4, -3, 3, -3, 2, -4, 1, -1, 0, 0, 0, 2, 1, 3, -1, 3, -1, 2, -3, 1, -3, 0, -2, 2)
+      equal:    yes
+   step 4: n = p + t a >= 0; bound on t from each entry
+   w=1: -1 + (-2) t >= 0 gives t <= -1/2
+   w=2: 1 + (1) t >= 0 gives t >= -1
+   w=3: 1 + (1) t >= 0 gives t >= -1
+   w=5: 1 + (1) t >= 0 gives t >= -1
+   w=19: 0 + (-1) t >= 0 gives t <= 0
+   w=24: 1 + (1) t >= 0 gives t >= -1
+   w=25: 1 + (1) t >= 0 gives t >= -1
+   w=26: 1 + (2) t >= 0 gives t >= -1/2
+   w=27: 0 + (-1) t >= 0 gives t <= 0
+   w=28: 0 + (-1) t >= 0 gives t <= 0
+   w=30: 0 + (-1) t >= 0 gives t <= 0
+   w=31: 0 + (-1) t >= 0 gives t <= 0
+   w=36: 0 + (-1) t >= 0 gives t <= 0
+   w=37: 1 + (1) t >= 0 gives t >= -1
+   w=41: 1 + (1) t >= 0 gives t >= -1
+   w=43: 0 + (-1) t >= 0 gives t <= 0
+   w=47: 1 + (1) t >= 0 gives t >= -1
+   w=50: 1 + (1) t >= 0 gives t >= -1
+   w=53: 0 + (-1) t >= 0 gives t <= 0
+   w=64: 0 + (-1) t >= 0 gives t <= 0
+   w=67: 1 + (1) t >= 0 gives t >= -1
+   w=74: 0 + (-1) t >= 0 gives t <= 0
+   w=84: 1 + (1) t >= 0 gives t >= -1
+   w=86: 1 + (1) t >= 0 gives t >= -1
+   w=90: 0 + (-1) t >= 0 gives t <= 0
+   w=91: 0 + (-1) t >= 0 gives t <= 0
+   w=92: 1 + (1) t >= 0 gives t >= -1
+   w=96: 1 + (1) t >= 0 gives t >= -1
+   w=98: 0 + (-1) t >= 0 gives t <= 0
+   w=103: 0 + (-1) t >= 0 gives t <= 0
+   t lies in [-1/2, -1/2]
+[56] the interval for t is one point: lower end, upper end  (paper.md line 45)
+      computed: -1/2
+      paper:    -1/2
+      equal:    yes
+   step 5: search over the remaining candidates, size 1
+   the only nonnegative rational solution n: 1:0 2:1/2 3:1/2 5:1/2 19:1/2 24:1/2 25:1/2 26:0 27:1/2 28:1/2 30:1/2 31:1/2 36:1/2 37:1/2 41:1/2 43:1/2 47:1/2 50:1/2 53:1/2 64:1/2 67:1/2 74:1/2 84:1/2 86:1/2 90:1/2 91:1/2 92:1/2 96:1/2 98:1/2 103:1/2
+[57] n, and c  (paper.md line 45)
+      computed: 1:0 2:1/2 3:1/2 5:1/2 19:1/2 24:1/2 25:1/2 26:0 27:1/2 28:1/2 30:1/2 31:1/2 36:1/2 37:1/2 41:1/2 43:1/2 47:1/2 50:1/2 53:1/2 64:1/2 67:1/2 74:1/2 84:1/2 86:1/2 90:1/2 91:1/2 92:1/2 96:1/2 98:1/2 103:1/2
+      paper:    1:0 2:1/2 3:1/2 5:1/2 19:1/2 24:1/2 25:1/2 26:0 27:1/2 28:1/2 30:1/2 31:1/2 36:1/2 37:1/2 41:1/2 43:1/2 47:1/2 50:1/2 53:1/2 64:1/2 67:1/2 74:1/2 84:1/2 86:1/2 90:1/2 91:1/2 92:1/2 96:1/2 98:1/2 103:1/2
+      equal:    yes
+[58] sum of n_w, and h  (paper.md line 45)
+      computed: 14
+      paper:    14
+      equal:    yes
+   entries of n that are not integers: 28, at (2, 3, 5, 19, 24, 25, 27, 28, 30, 31, 36, 37, 41, 43, 47, 50, 53, 64, 67, 74, 84, 86, 90, 91, 92, 96, 98, 103)
+[59] number of non-integer entries of n is positive, so no decomposition exists  (paper.md line 45)
+      left:     28
+      right:    0
+      left > right holds: yes
+   step 6: Lemma E's own argument, entry by entry
+[60] c_w at the entry 2 of a, w = 26  (paper.md line 45)
+      computed: 0
+      paper:    0
+      equal:    yes
+[61] c_w at the entry -2 of a, w = 1  (paper.md line 45)
+      computed: 0
+      paper:    0
+      equal:    yes
+[62] some entry of a is not divisible by d  (paper.md line 45)
+      computed: yes
+      paper:    yes
+      equal:    yes
+-- 4. the data of Lemma XX
+[63] sizes of the second and third axis  (paper.md line 121)
+      computed: (5, 7)
+      paper:    (5, 7)
+      equal:    yes
+[64] shape of W  (paper.md line 121)
+      computed: (3, 5)
+      paper:    (3, 5)
+      equal:    yes
+[65] shape of V  (paper.md line 121)
+      computed: (3, 7)
+      paper:    (3, 7)
+      equal:    yes
+[66] z of Appendix A, and z of the text  (paper.md line 121)
+      computed: (1, -1/2, -1/2)
+      paper:    (1, -1/2, -1/2)
+      equal:    yes
+   slices met by a: third axis (0, 1, 2, 3, 4, 5, 6), second axis (0, 1, 2, 3, 4)
+[67] number of slices of the third and second axis met by a  (paper.md line 121)
+      computed: (7, 5)
+      paper:    (7, 5)
+      equal:    yes
+[68] mixed differences of a(.,.,l) - a(.,.,0): all slices of the third axis in one class  (paper.md line 67)
+      computed: ((0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0))
+      paper:    ((0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0))
+      equal:    yes
+[69] mixed differences of a(.,j,.) - a(.,0,.): all slices of the second axis in one class  (paper.md line 67)
+      computed: ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0))
+      paper:    ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0))
+      equal:    yes
+[70] slice class of the third axis is not 0: mixed differences of a(.,.,0)  (paper.md line 67)
+      left:     (0, 0, -1, -1, -1, 0, -1, -1)
+      right:    (0, 0, 0, 0, 0, 0, 0, 0)
+      left != right holds: yes
+[71] slice class of the second axis is not 0: mixed differences of a(.,0,.)  (paper.md line 67)
+      left:     (1, 1, 0, 0, 1, 1, 0, 1, 0, 1, 0, 1)
+      right:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      left != right holds: yes
+-- 4. extender W (3 x 5): ((1, 0, 1, -1, -1), (-1, 1, -1, 0, 1), (0, -1, 0, 1, 0))
+[72] W: sums of the rows (one per i)  (paper.md line 87)
+      computed: (0, 0, 0)
+      paper:    (0, 0, 0)
+      equal:    yes
+[73] W: sums of the columns  (paper.md line 87)
+      computed: (0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0)
+      equal:    yes
+[74] W: smallest entry  (paper.md line 87)
+      left:     -1
+      right:    -1
+      left >= right holds: yes
+[75] W: largest entry  (paper.md line 87)
+      left:     1
+      right:    1
+      left <= right holds: yes
+   B_c = ((0, 0, 0, 0, 1), (0, 0, 0, -1, 0), (0, -1, 0, -1, 0))
+   T^{+1}(W) = {(0, 0), (0, 2), (1, 1), (1, 4), (2, 3)}
+[76] T^{+1}(W) independent: potentials (rho, gamma) with rho_i + gamma_j = 0 off T form the line (c, -c): dimension  (paper.md line 69)
+      computed: 1
+      paper:    1
+      equal:    yes
+[77] T^{+1}(W): number of components of the graph of the cells not in T  (paper.md line 69)
+      computed: 1
+      paper:    1
+      equal:    yes
+[78] (X2) potentials for B_c off T^{+1}(W), first row potential 0, exist  (paper.md line 88)
+      computed: yes
+      paper:    yes
+      equal:    yes
+   row potentials (0, -1, -1), column potentials (1, 0, 1, 0, 1)
+[79] (X2) B_c(i, .) on the cells off T, and the sums of potentials  (paper.md line 88)
+      computed: (0, 0, 1, 0, 0, -1, 0, -1, 0, 0)
+      paper:    (0, 0, 1, 0, 0, -1, 0, -1, 0, 0)
+      equal:    yes
+[80] the potentials are integral: largest denominator  (paper.md line 99)
+      computed: 1
+      paper:    1
+      equal:    yes
+   new slice of a'' (B_c minus potentials): ((-1, 0, -1, 0, 0), (0, 1, 0, 0, 0), (0, 0, 0, 0, 0))
+[81] cells off T where it is not 0 (so T^{+1}(W) carries the class)  (paper.md line 101)
+      computed: ()
+      paper:    ()
+      equal:    yes
+   T^{-1}(W) = {(0, 3), (0, 4), (1, 0), (1, 2), (2, 1)}
+[82] T^{-1}(W) independent: potentials (rho, gamma) with rho_i + gamma_j = 0 off T form the line (c, -c): dimension  (paper.md line 69)
+      computed: 1
+      paper:    1
+      equal:    yes
+[83] T^{-1}(W): number of components of the graph of the cells not in T  (paper.md line 69)
+      computed: 1
+      paper:    1
+      equal:    yes
+[84] (X2) potentials for B_c off T^{-1}(W), first row potential 0, exist  (paper.md line 88)
+      computed: yes
+      paper:    yes
+      equal:    yes
+   row potentials (0, 0, 0), column potentials (0, 0, 0, -1, 0)
+[85] (X2) B_c(i, .) on the cells off T, and the sums of potentials  (paper.md line 88)
+      computed: (0, 0, 0, 0, -1, 0, 0, 0, -1, 0)
+      paper:    (0, 0, 0, 0, -1, 0, 0, 0, -1, 0)
+      equal:    yes
+[86] the potentials are integral: largest denominator  (paper.md line 99)
+      computed: 1
+      paper:    1
+      equal:    yes
+   new slice of a'' (B_c minus potentials): ((0, 0, 0, 1, 1), (0, 0, 0, 0, 0), (0, -1, 0, 0, 0))
+[87] cells off T where it is not 0 (so T^{-1}(W) carries the class)  (paper.md line 101)
+      computed: ()
+      paper:    ()
+      equal:    yes
+-- 4. extender V (3 x 7): ((-1, 0, 1, -1, 0, 0, 1), (0, 1, -1, 1, -1, 1, -1), (1, -1, 0, 0, 1, -1, 0))
+[88] V: sums of the rows (one per i)  (paper.md line 87)
+      computed: (0, 0, 0)
+      paper:    (0, 0, 0)
+      equal:    yes
+[89] V: sums of the columns  (paper.md line 87)
+      computed: (0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[90] V: smallest entry  (paper.md line 87)
+      left:     -1
+      right:    -1
+      left >= right holds: yes
+[91] V: largest entry  (paper.md line 87)
+      left:     1
+      right:    1
+      left <= right holds: yes
+   B_b = ((0, 0, -1, 0, 0, 0, -1), (0, 1, 0, 0, 0, 1, 0), (0, 0, 0, 0, 1, 0, 0))
+   T^{+1}(V) = {(0, 2), (0, 6), (1, 1), (1, 3), (1, 5), (2, 0), (2, 4)}
+[92] T^{+1}(V) independent: potentials (rho, gamma) with rho_i + gamma_j = 0 off T form the line (c, -c): dimension  (paper.md line 69)
+      computed: 1
+      paper:    1
+      equal:    yes
+[93] T^{+1}(V): number of components of the graph of the cells not in T  (paper.md line 69)
+      computed: 1
+      paper:    1
+      equal:    yes
+[94] (X2) potentials for B_b off T^{+1}(V), first row potential 0, exist  (paper.md line 88)
+      computed: yes
+      paper:    yes
+      equal:    yes
+   row potentials (0, 0, 0), column potentials (0, 0, 0, 0, 0, 0, 0)
+[95] (X2) B_b(i, .) on the cells off T, and the sums of potentials  (paper.md line 88)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[96] the potentials are integral: largest denominator  (paper.md line 99)
+      computed: 1
+      paper:    1
+      equal:    yes
+   new slice of a'' (B_b minus potentials): ((0, 0, -1, 0, 0, 0, -1), (0, 1, 0, 0, 0, 1, 0), (0, 0, 0, 0, 1, 0, 0))
+[97] cells off T where it is not 0 (so T^{+1}(V) carries the class)  (paper.md line 101)
+      computed: ()
+      paper:    ()
+      equal:    yes
+   T^{-1}(V) = {(0, 0), (0, 3), (1, 2), (1, 4), (1, 6), (2, 1), (2, 5)}
+[98] T^{-1}(V) independent: potentials (rho, gamma) with rho_i + gamma_j = 0 off T form the line (c, -c): dimension  (paper.md line 69)
+      computed: 1
+      paper:    1
+      equal:    yes
+[99] T^{-1}(V): number of components of the graph of the cells not in T  (paper.md line 69)
+      computed: 1
+      paper:    1
+      equal:    yes
+[100] (X2) potentials for B_b off T^{-1}(V), first row potential 0, exist  (paper.md line 88)
+      computed: yes
+      paper:    yes
+      equal:    yes
+   row potentials (0, 1, 1), column potentials (-1, 0, -1, -1, 0, 0, -1)
+[101] (X2) B_b(i, .) on the cells off T, and the sums of potentials  (paper.md line 88)
+      computed: (0, -1, 0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 1, 0)
+      paper:    (0, -1, 0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 1, 0)
+      equal:    yes
+[102] the potentials are integral: largest denominator  (paper.md line 99)
+      computed: 1
+      paper:    1
+      equal:    yes
+   new slice of a'' (B_b minus potentials): ((1, 0, 0, 1, 0, 0, 0), (0, 0, 0, 0, -1, 0, 0), (0, -1, 0, 0, 0, -1, 0))
+[103] cells off T where it is not 0 (so T^{-1}(V) carries the class)  (paper.md line 101)
+      computed: ()
+      paper:    ()
+      equal:    yes
+-- 4. (X3): z = (1, -1/2, -1/2)
+[104] sum of z  (paper.md line 89)
+      computed: 0
+      paper:    0
+      equal:    yes
+[105] smallest entry of z  (paper.md line 89)
+      left:     -1/2
+      right:    -1
+      left >= right holds: yes
+[106] largest entry of z  (paper.md line 89)
+      left:     1
+      right:    1
+      left <= right holds: yes
+   (s,t) = (+1,+1): D = (0, 1, 1), set {i : s t z_i != 1} = (1, 2)
+[107] (s,t) = (+1,+1): that set is nonempty, its size  (paper.md line 89)
+      left:     2
+      right:    0
+      left > right holds: yes
+[108] (s,t) = (+1,+1): number of values of D on that set (constant)  (paper.md line 89)
+      computed: 1
+      paper:    1
+      equal:    yes
+   delta = 1
+[109] (s,t) = (+1,+1): corner values D - delta  (paper.md line 121)
+      computed: (-1, 0, 0)
+      paper:    (-1, 0, 0)
+      equal:    yes
+   (s,t) = (+1,-1): D = (0, 0, 0), set {i : s t z_i != 1} = (0, 1, 2)
+[110] (s,t) = (+1,-1): that set is nonempty, its size  (paper.md line 89)
+      left:     3
+      right:    0
+      left > right holds: yes
+[111] (s,t) = (+1,-1): number of values of D on that set (constant)  (paper.md line 89)
+      computed: 1
+      paper:    1
+      equal:    yes
+   delta = 0
+[112] (s,t) = (+1,-1): corner values D - delta  (paper.md line 121)
+      computed: (0, 0, 0)
+      paper:    (0, 0, 0)
+      equal:    yes
+   (s,t) = (-1,+1): D = (0, 0, 0), set {i : s t z_i != 1} = (0, 1, 2)
+[113] (s,t) = (-1,+1): that set is nonempty, its size  (paper.md line 89)
+      left:     3
+      right:    0
+      left > right holds: yes
+[114] (s,t) = (-1,+1): number of values of D on that set (constant)  (paper.md line 89)
+      computed: 1
+      paper:    1
+      equal:    yes
+   delta = 0
+[115] (s,t) = (-1,+1): corner values D - delta  (paper.md line 121)
+      computed: (0, 0, 0)
+      paper:    (0, 0, 0)
+      equal:    yes
+   (s,t) = (-1,-1): D = (0, -1, -1), set {i : s t z_i != 1} = (1, 2)
+[116] (s,t) = (-1,-1): that set is nonempty, its size  (paper.md line 89)
+      left:     2
+      right:    0
+      left > right holds: yes
+[117] (s,t) = (-1,-1): number of values of D on that set (constant)  (paper.md line 89)
+      computed: 1
+      paper:    1
+      equal:    yes
+   delta = -1
+[118] (s,t) = (-1,-1): corner values D - delta  (paper.md line 121)
+      computed: (1, 0, 0)
+      paper:    (1, 0, 0)
+      equal:    yes
+
+======================================================================
+SUMMARY
+B: 118 comparisons, 0 not equal: all equal
+cited and not computed in every row: Phi_m irreducible, every root a vertex, lattice points of C_m are the roots and 0 (H1)
+exit code 0

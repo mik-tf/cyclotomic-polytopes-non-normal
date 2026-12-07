@@ -1,0 +1,7 @@
+Phi_105 coeffs nonzero: 33 max|c| 2
+sum lambda = 13  #nonzero 26
+primal reproduces alpha: True
+max y(root) = 1  y(alpha) = 13
+#tight = 49  matches claim: True  primal support in tight: True
+y(0)=0 so 0 not on face; sum of all roots == 0: True
+sum of mu_3, mu_5, mu_7 are zero: True True True (3*2+5*(-1)=1 -> 0 is an affine integer comb of roots; V[k]=e_k for k<48: True )

@@ -1,0 +1,24 @@
+paper     sha256 da7931a8285c331f53020580138eae0244c1e388dbb3c4c95702a908cd81ff6e
+Appendix A: 13 LaTeX arrays, sha256 of the section 89356a974183d09322c0c572b42b77b9480cf011609a73b581c15b2924d38ec3
+c385_face sha256 ce608d0e0c88e4178f8d7549df17f4b89dfb1662ebbbaa72da3aa5bd4c38fda1
+pairs     sha256 69cc3193d3953cd512a6eac10ac76c3016e5b32180cc92f8d50d8d3f562f209c
+hit       sha256 4a4accbe1b802d0b09c6827f4383c05a8a8833e2b49ff408094e6dccd8ca3329 (entries: 1)
+
+r4.py reads for B, from the first entry of the pairs file: keys x, S_cells, a, W, V, z; box (3, 5, 7) typed in r4.py
+B: 7*(1-x) == Appendix A y grid                                    EQUAL
+B: nonzero relation (S_cells, a) == Appendix A relation (up to sign) EQUAL
+B: S_cells == cells with y = 7 of Appendix A                       EQUAL
+B: S_cells == cells with a number in the relation grid             EQUAL
+B: W == Appendix A W                                               EQUAL
+B: V == Appendix A V                                               EQUAL
+B: z == (1, -1/2, -1/2) of the paper                               EQUAL
+
+verify.py reads for 385, from the hit file: keys p, q, r, x, S_exps, a, d
+385: box (p, q, r) == (5, 7, 11)                                   EQUAL
+385: 11760*(1-x) == c385_face.json y grid                          EQUAL
+385: S_exps == exponents of the cells with y = 11760               EQUAL
+385: S_exps == exponents of the cells with a number in a_grid      EQUAL
+385: nonzero relation (S_exps, a) == c385_face.json (up to sign)   EQUAL
+385: Appendix A.3 52-cell table == c385_face.json tight cells      EQUAL
+
+0 comparison(s) DIFFERENT

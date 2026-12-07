@@ -1,0 +1,28 @@
+⚠ [18250/18264] Built CyclotomicNormality.Data (268s)
+warning: CyclotomicNormality/Data.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18264] Ran CyclotomicNormality.Data:irArts
+warning: CyclotomicNormality/Data.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18264] Built CyclotomicNormality.Defs (6.0s)
+✔ [18254/18264] Built CyclotomicNormality.Facts (138s)
+⚠ [18256/18264] Built CyclotomicNormality.Bridge (8.4s)
+warning: CyclotomicNormality/Bridge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18264] Built CyclotomicNormality.Main (7.5s)
+warning: CyclotomicNormality/Main.lean:26:19: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PA] at e1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CyclotomicNormality/Main.lean:31:12: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18259/18264] Ran CyclotomicNormality.Bridge:irArts
+warning: CyclotomicNormality/Bridge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18260/18264] Built CyclotomicNormality.Kron (8.9s)
+✔ [18262/18264] Built CyclotomicNormality.Final (6.7s)
+Build completed successfully (18264 jobs).

@@ -1,0 +1,27 @@
+Verification build record (2026-12-07)
+Python: 3.12.3 (Linux x86_64)
+Packages: numpy 1.26.4, sympy 1.12, mpmath 1.2.1
+Lean 4 record: records/build-2026-12-02/lean/RECORD.txt (unchanged .lean sources; 0 sorry; standard axioms only)
+
+SHA-256 checksums:
+  Appendix A (heading to EOF)                   89356a974183d09322c0c572b42b77b9480cf011609a73b581c15b2924d38ec3
+  paper.md                                      da7931a8285c331f53020580138eae0244c1e388dbb3c4c95702a908cd81ff6e
+  intro/intro.md                                e26d52906489810aa2268dcc91149cfceb5281c028ed57d096115fbe58fed317
+  code/certificates/c385_face.json              ce608d0e0c88e4178f8d7549df17f4b89dfb1662ebbbaa72da3aa5bd4c38fda1
+  code/second/check2.py                         4e28e35bbe6f8122e4326782ddc29ccc6268607d6a256856fe36a416f45ef8d0
+  code/second/compare_inputs.py                 44950b44452a71203b458b2cf77053287e2a58e5388291a0584a96cf3b808f2f
+  code/g2/verify.py                             f66935e5d20b98b8b36a290f52adf5d6de1bbc44a4adb38f56c372d8e9929e19
+  code/g3/ver.py                                254e4ada4fed2a478192ae21a2202d5e6d9be006e4982894ddf70af9aa170dec
+  code/g4/r4.py                                 4d542bb4b35150c20ff382f8b17d9e4595141e7e493a326c070e74aa5cfe37da
+  records/build-2026-12-02/lean/axioms.out      b9365ac7c52bdbd8fe129ff2cbe4c4d90e1b035de0956e44478713c5ab1eaf04
+  records/build-2026-12-07/check2_facet.out     6b195fda03051ad5abd1a5efb3775fe83c0709f6f8435b1984b7e6d5d91c434a
+  records/build-2026-12-07/check2_B.out         70918e910372bfb820a7c83b35c11c33053b92e1001376d560943c3a7269e052
+  records/build-2026-12-07/check2_385.out       8128f1a08cdda78ef7916aadf50887996ef07ef7bdb85487a4f05085a5c8832a
+  records/build-2026-12-07/compare_inputs.out   d79df51fdbf82a626be62e659cbd41e146327e05ae3ea1d0663f249c072c47e0
+  records/build-2026-12-07/verify_385.out       50619608fd83d48fbe5ebe81ff077f4059d32a17673a5cba0bf615719455193d
+  records/build-2026-12-07/r4_B.out             395ac9f3135ec27cf49f254aabcc48f8e91b4b58d1df918bde76e18b4a5d90f7
+  records/build-2026-12-07/ver_385.out          c2799007af7724975f0b36253cf96ef89555424d286a714ade12803fa8e77d94
+  records/build-2026-12-07/indep_v1.out         86dbff0a03a7ce2b442b9a50210e8787d15b923d1bdf66deadca79fc26e780ff
+  records/build-2026-12-07/indep_v2.out         f9ad8b55b659cb71327fc7e5cf227c0b1ab78b35406b0b5380bbaf5fd33a9e38
+  records/build-2026-12-07/indep_v3.out         6b088ffdc58f07c1752e0bf602e493cead254e7583bc47da01740e3a5b43729e
+  records/build-2026-12-07/indep_v4.out         621cd248ba1e97512b1b4417b7b38c6a09886024c37804c618597db4c6aa14d8

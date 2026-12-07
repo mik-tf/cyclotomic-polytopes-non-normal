@@ -1,0 +1,4 @@
+alpha: t-range [1/2, 1/2], nonneg integer reps: 0
+  c0 denominators: [1] ; entries with a_j=0 that are non-integral: 0
+  scan of t in (1/2)Z over range: integer reps 0  (any integer c has t in (1/2)Z? a has entries ±1 and c0 in (1/2)Z: True )
+positive controls found: 200/200

@@ -1,0 +1,26 @@
+paper     sha256 81a690dcbecbcfd1582fd3f305730fe2bfd9868e432c2215c8cc166eab61606b
+Appendix A: 10 code blocks, sha256 of the section 5dfe9d3a3b17d88e6429a3a1874c3f072b2a7904a0236a4be68481fb61ee5028
+pairs     sha256 69cc3193d3953cd512a6eac10ac76c3016e5b32180cc92f8d50d8d3f562f209c
+hit       sha256 4a4accbe1b802d0b09c6827f4383c05a8a8833e2b49ff408094e6dccd8ca3329 (entries: 1)
+
+r4.py reads for B, from the first entry of the pairs file: keys x, S_cells, a, W, V, z; box (3, 5, 7) typed in r4.py
+ record: len(S_cells) = 30, len(a) = 30, nonzero a = 30, odd a = 28, len(x) = 105, W [[1, 0, 1, -1, -1], [-1, 1, -1, 0, 1], [0, -1, 0, 1, 0]], V [[-1, 0, 1, -1, 0, 0, 1], [0, 1, -1, 1, -1, 1, -1], [1, -1, 0, 0, 1, -1, 0]], z ['1', '-1/2', '-1/2']
+ paper : cells with y = 7 (tight) = 30, cells with a number in the relation grid = 30, nonzero a = 30, odd a = 28
+B: 7*(1-x) == Appendix A y grid                                    EQUAL
+B: nonzero relation (S_cells, a) == Appendix A relation (up to sign) EQUAL
+B: S_cells == cells with y = 7 of Appendix A                       EQUAL
+B: S_cells == cells with a number in the relation grid             EQUAL
+B: W == Appendix A W                                               EQUAL
+B: V == Appendix A V                                               EQUAL
+B: z == (1, -1/2, -1/2) of the paper                               EQUAL
+
+verify.py reads for 385, from the hit file: keys p, q, r, x, S_exps, a, d
+ record: box (5, 7, 11), m = 385, len(S_exps) = 52, len(a) = 52, nonzero a = 52, len(x) = 385, d = 2
+ paper : cells with y = 11760 (tight) = 52, cells with a number in the relation grid = 52, nonzero a = 52
+385: box (p, q, r) == (5, 7, 11)                                   EQUAL
+385: 11760*(1-x) == Appendix A y grid                              EQUAL
+385: S_exps == exponents of the cells with y = 11760               EQUAL
+385: S_exps == exponents of the cells with a number in the relation grid EQUAL
+385: nonzero relation (S_exps, a) == Appendix A relation (up to sign) EQUAL
+
+0 comparison(s) DIFFERENT

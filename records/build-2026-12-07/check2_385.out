@@ -1,0 +1,737 @@
+check2.py sha256: 4e28e35bbe6f8122e4326782ddc29ccc6268607d6a256856fe36a416f45ef8d0
+data file sha256: da7931a8285c331f53020580138eae0244c1e388dbb3c4c95702a908cd81ff6e
+Python: 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]
+rows to do: face (m = 385)
+
+======================================================================
+ROW face: m = 385, record of Appendix A at line 402, table row at line 145, |S| = 52, h = 24 (paper)
+-- 1a. m, Phi_m, the points
+   m = 385, prime factors (trial division) (5, 7, 11)
+[1] m is odd  (paper.md line 25)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[2] number of distinct primes of m is at least 3  (paper.md line 25)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[3] 3 | m or 385 | m (remainders 1, 0)  (paper.md line 31)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[4] primes of m, and the table's  (paper.md line 145)
+      computed: (5, 7, 11)
+      paper:    (5, 7, 11)
+      equal:    yes
+   Phi_m by exact division, coefficients from x^0: (1, 1, 1, 1, 1, 0, 0, -1, -1, -1, -1, -2, -1, -1, -1, -1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, -1, -1, -1, -1, -2, -1, -1, -1, -1, 0, 0, 1, 1, 2, 2, 2, 1, 1, 0, 0, -1, -1, -1, -1, -2, -1, -1, -1, 0, 1, 1, 2, 2, 1, 1, 1, 0, 0, 0, -1, -1, -1, -2, -2, -1, -1, -1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, -1, -2, -1, -1, -1, 0, 1, 1, 2, 2, 2, 2, 2, 1, 1, 0, -1, -2, -2, -3, -3, -3, -2, -2, -1, 0, 1, 1, 2, 2, 2, 2, 2, 1, 1, 0, -1, -1, -1, -2, -1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, -1, -1, -1, -2, -2, -1, -1, -1, 0, 0, 0, 1, 1, 1, 2, 2, 1, 1, 0, -1, -1, -1, -2, -1, -1, -1, -1, 0, 0, 1, 1, 2, 2, 2, 1, 1, 0, 0, -1, -1, -1, -1, -2, -1, -1, -1, -1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, -1, -1, -1, -1, -2, -1, -1, -1, -1, 0, 0, 1, 1, 1, 1, 1)
+[5] degree of Phi_m, and phi(m) = product of (p-1)p^(e-1)  (paper.md line 21)
+      computed: 240
+      paper:    240
+      equal:    yes
+[6] Moebius identity: Phi_m times product of (x^(m/d)-1) over mu(d)=-1, against product over mu(d)=1  (paper.md line 161)
+      computed: (1, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0, -1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, -1, 0, 0, 0, -1, 0, -1, 0, 0, 0, 0, 1)
+      paper:    (1, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0, -1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, -1, 0, 0, 0, -1, 0, -1, 0, 0, 0, 0, 1)
+      equal:    yes
+[7] x^m mod Phi_m is 1  (paper.md line 161)
+      computed: (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[8] x^0..x^(phi-1) are the unit vectors (so the roots generate L_m = Z^phi)  (paper.md line 21)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[9] number of distinct points x^k mod Phi_m, k = 0..m-1  (paper.md line 21)
+      computed: 385
+      paper:    385
+      equal:    yes
+   [not computed: Phi_m is irreducible (classical); every root is a vertex of C_m (paper.md 33, 190, cited)]
+-- 1b. the functional (a table on the box 5 x 7 x 11, divided by 11760)
+[10] sizes of the box are the primes of m, the first is the smallest  (paper.md line 49)
+      computed: (5, 7, 11)
+      paper:    (5, 7, 11)
+      equal:    yes
+[11] sizes of the box, Appendix A against the text  (paper.md line 149)
+      computed: (5, 7, 11)
+      paper:    (5, 7, 11)
+      equal:    yes
+[12] m in the text  (paper.md line 149)
+      computed: 385
+      paper:    385
+      equal:    yes
+[13] (m, m/n1, m/n2, m/n3), and the root of the cell (i, j, l)  (paper.md line 402)
+      computed: (385, 77, 55, 35)
+      paper:    (385, 77, 55, 35)
+      equal:    yes
+[14] cells to exponents is a bijection: number of exponents hit  (paper.md line 49)
+      computed: 385
+      paper:    385
+      equal:    yes
+   the functional is fixed by its values on the power basis, read from the table; on every root:
+   k=0 cell=(0, 0, 0)  functional 11/21  table 11/21  equal yes
+   k=1 cell=(3, 6, 6)  functional -131/168  table -131/168  equal yes
+   k=2 cell=(1, 5, 1)  functional 1  table 1  equal yes
+   k=3 cell=(4, 4, 7)  functional -19/168  table -19/168  equal yes
+   k=4 cell=(2, 3, 2)  functional 1  table 1  equal yes
+   k=5 cell=(0, 2, 8)  functional 11/168  table 11/168  equal yes
+   k=6 cell=(3, 1, 3)  functional -1/3  table -1/3  equal yes
+   k=7 cell=(1, 0, 9)  functional 1  table 1  equal yes
+   k=8 cell=(4, 6, 4)  functional -97/840  table -97/840  equal yes
+   k=9 cell=(2, 5, 10)  functional -9/14  table -9/14  equal yes
+   k=10 cell=(0, 4, 5)  functional -31/336  table -31/336  equal yes
+   k=11 cell=(3, 3, 0)  functional 1  table 1  equal yes
+   k=12 cell=(1, 2, 6)  functional 1  table 1  equal yes
+   k=13 cell=(4, 1, 1)  functional 3/28  table 3/28  equal yes
+   k=14 cell=(2, 0, 7)  functional 1/12  table 1/12  equal yes
+   k=15 cell=(0, 6, 2)  functional 79/420  table 79/420  equal yes
+   k=16 cell=(3, 5, 8)  functional 37/392  table 37/392  equal yes
+   k=17 cell=(1, 4, 3)  functional -1/7  table -1/7  equal yes
+   k=18 cell=(4, 3, 9)  functional 191/336  table 191/336  equal yes
+   k=19 cell=(2, 2, 4)  functional 51/560  table 51/560  equal yes
+   k=20 cell=(0, 1, 10)  functional -27/196  table -27/196  equal yes
+   k=21 cell=(3, 0, 5)  functional -563/1960  table -563/1960  equal yes
+   k=22 cell=(1, 6, 0)  functional -11861/11760  table -11861/11760  equal yes
+   k=23 cell=(4, 5, 6)  functional 3/4  table 3/4  equal yes
+   k=24 cell=(2, 4, 1)  functional -5/24  table -5/24  equal yes
+   k=25 cell=(0, 3, 7)  functional 43/168  table 43/168  equal yes
+   k=26 cell=(3, 2, 2)  functional 11/280  table 11/280  equal yes
+   k=27 cell=(1, 1, 8)  functional -1693/1680  table -1693/1680  equal yes
+   k=28 cell=(4, 0, 3)  functional -23/84  table -23/84  equal yes
+   k=29 cell=(2, 6, 9)  functional 1  table 1  equal yes
+   k=30 cell=(0, 5, 4)  functional 5/42  table 5/42  equal yes
+   k=31 cell=(3, 4, 10)  functional -79/168  table -79/168  equal yes
+   k=32 cell=(1, 3, 5)  functional -163/280  table -163/280  equal yes
+   k=33 cell=(4, 2, 0)  functional 3/10  table 3/10  equal yes
+   k=34 cell=(2, 1, 6)  functional 3/56  table 3/56  equal yes
+   k=35 cell=(0, 0, 1)  functional 575/1176  table 575/1176  equal yes
+   k=36 cell=(3, 6, 7)  functional 1/7  table 1/7  equal yes
+   k=37 cell=(1, 5, 2)  functional -4  table -4  equal yes
+   k=38 cell=(4, 4, 8)  functional 11/84  table 11/84  equal yes
+   k=39 cell=(2, 3, 3)  functional 1  table 1  equal yes
+   k=40 cell=(0, 2, 9)  functional 1  table 1  equal yes
+   k=41 cell=(3, 1, 4)  functional -11/20  table -11/20  equal yes
+   k=42 cell=(1, 0, 10)  functional -295/588  table -295/588  equal yes
+   k=43 cell=(4, 6, 5)  functional 4/21  table 4/21  equal yes
+   k=44 cell=(2, 5, 0)  functional 3/4  table 3/4  equal yes
+   k=45 cell=(0, 4, 6)  functional -118/147  table -118/147  equal yes
+   k=46 cell=(3, 3, 1)  functional -3103/5880  table -3103/5880  equal yes
+   k=47 cell=(1, 2, 7)  functional -29/168  table -29/168  equal yes
+   k=48 cell=(4, 1, 2)  functional -281/420  table -281/420  equal yes
+   k=49 cell=(2, 0, 8)  functional 193/1680  table 193/1680  equal yes
+   k=50 cell=(0, 6, 3)  functional -67/112  table -67/112  equal yes
+   k=51 cell=(3, 5, 9)  functional -51/70  table -51/70  equal yes
+   k=52 cell=(1, 4, 4)  functional 23/84  table 23/84  equal yes
+   k=53 cell=(4, 3, 10)  functional -193/336  table -193/336  equal yes
+   k=54 cell=(2, 2, 5)  functional 55/784  table 55/784  equal yes
+   k=55 cell=(0, 1, 0)  functional 571/2940  table 571/2940  equal yes
+   k=56 cell=(3, 0, 6)  functional -31/21  table -31/21  equal yes
+   k=57 cell=(1, 6, 1)  functional -137/280  table -137/280  equal yes
+   k=58 cell=(4, 5, 7)  functional 1/2  table 1/2  equal yes
+   k=59 cell=(2, 4, 2)  functional -19/21  table -19/21  equal yes
+   k=60 cell=(0, 3, 8)  functional -229/420  table -229/420  equal yes
+   k=61 cell=(3, 2, 3)  functional -5/84  table -5/84  equal yes
+   k=62 cell=(1, 1, 9)  functional 1  table 1  equal yes
+   k=63 cell=(4, 0, 4)  functional -463/840  table -463/840  equal yes
+   k=64 cell=(2, 6, 10)  functional 33/392  table 33/392  equal yes
+   k=65 cell=(0, 5, 5)  functional -293/840  table -293/840  equal yes
+   k=66 cell=(3, 4, 0)  functional -17/28  table -17/28  equal yes
+   k=67 cell=(1, 3, 6)  functional -2  table -2  equal yes
+   k=68 cell=(4, 2, 1)  functional 163/840  table 163/840  equal yes
+   k=69 cell=(2, 1, 7)  functional -13/140  table -13/140  equal yes
+   k=70 cell=(0, 0, 2)  functional -13/42  table -13/42  equal yes
+   k=71 cell=(3, 6, 8)  functional 143/336  table 143/336  equal yes
+   k=72 cell=(1, 5, 3)  functional 1  table 1  equal yes
+   k=73 cell=(4, 4, 9)  functional 1  table 1  equal yes
+   k=74 cell=(2, 3, 4)  functional 1  table 1  equal yes
+   k=75 cell=(0, 2, 10)  functional 43/168  table 43/168  equal yes
+   k=76 cell=(3, 1, 5)  functional -4901/5880  table -4901/5880  equal yes
+   k=77 cell=(1, 0, 0)  functional -419/420  table -419/420  equal yes
+   k=78 cell=(4, 6, 6)  functional -4/21  table -4/21  equal yes
+   k=79 cell=(2, 5, 1)  functional 11/56  table 11/56  equal yes
+   k=80 cell=(0, 4, 7)  functional 257/840  table 257/840  equal yes
+   k=81 cell=(3, 3, 2)  functional -1/56  table -1/56  equal yes
+   k=82 cell=(1, 2, 8)  functional -823/1680  table -823/1680  equal yes
+   k=83 cell=(4, 1, 3)  functional 4/15  table 4/15  equal yes
+   k=84 cell=(2, 0, 9)  functional -47/84  table -47/84  equal yes
+   k=85 cell=(0, 6, 4)  functional -181/560  table -181/560  equal yes
+   k=86 cell=(3, 5, 10)  functional -85/1176  table -85/1176  equal yes
+   k=87 cell=(1, 4, 5)  functional 7/24  table 7/24  equal yes
+   k=88 cell=(4, 3, 0)  functional 1  table 1  equal yes
+   k=89 cell=(2, 2, 6)  functional -29/56  table -29/56  equal yes
+   k=90 cell=(0, 1, 1)  functional 2/35  table 2/35  equal yes
+   k=91 cell=(3, 0, 7)  functional 125/392  table 125/392  equal yes
+   k=92 cell=(1, 6, 2)  functional 9/14  table 9/14  equal yes
+   k=93 cell=(4, 5, 8)  functional 1/84  table 1/84  equal yes
+   k=94 cell=(2, 4, 3)  functional -559/1680  table -559/1680  equal yes
+   k=95 cell=(0, 3, 9)  functional 1  table 1  equal yes
+   k=96 cell=(3, 2, 4)  functional 1/3  table 1/3  equal yes
+   k=97 cell=(1, 1, 10)  functional -103/168  table -103/168  equal yes
+   k=98 cell=(4, 0, 5)  functional 9/280  table 9/280  equal yes
+   k=99 cell=(2, 6, 0)  functional 73/112  table 73/112  equal yes
+   k=100 cell=(0, 5, 6)  functional 19/28  table 19/28  equal yes
+   k=101 cell=(3, 4, 1)  functional -13/56  table -13/56  equal yes
+   k=102 cell=(1, 3, 7)  functional -5/7  table -5/7  equal yes
+   k=103 cell=(4, 2, 2)  functional -5/56  table -5/56  equal yes
+   k=104 cell=(2, 1, 8)  functional 187/420  table 187/420  equal yes
+   k=105 cell=(0, 0, 3)  functional -11/42  table -11/42  equal yes
+   k=106 cell=(3, 6, 9)  functional -429/280  table -429/280  equal yes
+   k=107 cell=(1, 5, 4)  functional 1  table 1  equal yes
+   k=108 cell=(4, 4, 10)  functional 5/84  table 5/84  equal yes
+   k=109 cell=(2, 3, 5)  functional 1  table 1  equal yes
+   k=110 cell=(0, 2, 0)  functional -1331/2352  table -1331/2352  equal yes
+   k=111 cell=(3, 1, 6)  functional 17/168  table 17/168  equal yes
+   k=112 cell=(1, 0, 1)  functional -242/245  table -242/245  equal yes
+   k=113 cell=(4, 6, 7)  functional -41/120  table -41/120  equal yes
+   k=114 cell=(2, 5, 2)  functional 1  table 1  equal yes
+   k=115 cell=(0, 4, 8)  functional -797/2940  table -797/2940  equal yes
+   k=116 cell=(3, 3, 3)  functional -47/56  table -47/56  equal yes
+   k=117 cell=(1, 2, 9)  functional 1  table 1  equal yes
+   k=118 cell=(4, 1, 4)  functional 43/56  table 43/56  equal yes
+   k=119 cell=(2, 0, 10)  functional -25/168  table -25/168  equal yes
+   k=120 cell=(0, 6, 5)  functional 367/1176  table 367/1176  equal yes
+   k=121 cell=(3, 5, 0)  functional -23/168  table -23/168  equal yes
+   k=122 cell=(1, 4, 6)  functional 1  table 1  equal yes
+   k=123 cell=(4, 3, 1)  functional -117/280  table -117/280  equal yes
+   k=124 cell=(2, 2, 7)  functional -69/140  table -69/140  equal yes
+   k=125 cell=(0, 1, 2)  functional 1/12  table 1/12  equal yes
+   k=126 cell=(3, 0, 8)  functional -773/1680  table -773/1680  equal yes
+   k=127 cell=(1, 6, 3)  functional 1/24  table 1/24  equal yes
+   k=128 cell=(4, 5, 9)  functional -19/70  table -19/70  equal yes
+   k=129 cell=(2, 4, 4)  functional 4/21  table 4/21  equal yes
+   k=130 cell=(0, 3, 10)  functional -1741/2352  table -1741/2352  equal yes
+   k=131 cell=(3, 2, 5)  functional 31/168  table 31/168  equal yes
+   k=132 cell=(1, 1, 0)  functional 365/2352  table 365/2352  equal yes
+   k=133 cell=(4, 0, 6)  functional -19/56  table -19/56  equal yes
+   k=134 cell=(2, 6, 1)  functional -19/28  table -19/28  equal yes
+   k=135 cell=(0, 5, 7)  functional -337/420  table -337/420  equal yes
+   k=136 cell=(3, 4, 2)  functional 1/14  table 1/14  equal yes
+   k=137 cell=(1, 3, 8)  functional 173/280  table 173/280  equal yes
+   k=138 cell=(4, 2, 3)  functional -137/336  table -137/336  equal yes
+   k=139 cell=(2, 1, 9)  functional -37/84  table -37/84  equal yes
+   k=140 cell=(0, 0, 4)  functional 29/84  table 29/84  equal yes
+   k=141 cell=(3, 6, 10)  functional 1/28  table 1/28  equal yes
+   k=142 cell=(1, 5, 5)  functional 1  table 1  equal yes
+   k=143 cell=(4, 4, 0)  functional -317/840  table -317/840  equal yes
+   k=144 cell=(2, 3, 6)  functional -1  table -1  equal yes
+   k=145 cell=(0, 2, 1)  functional -1/8  table -1/8  equal yes
+   k=146 cell=(3, 1, 7)  functional 199/1176  table 199/1176  equal yes
+   k=147 cell=(1, 0, 2)  functional 23/56  table 23/56  equal yes
+   k=148 cell=(4, 6, 8)  functional 5/16  table 5/16  equal yes
+   k=149 cell=(2, 5, 3)  functional -1711/1960  table -1711/1960  equal yes
+   k=150 cell=(0, 4, 9)  functional 1  table 1  equal yes
+   k=151 cell=(3, 3, 4)  functional -11/30  table -11/30  equal yes
+   k=152 cell=(1, 2, 10)  functional 71/588  table 71/588  equal yes
+   k=153 cell=(4, 1, 5)  functional 89/168  table 89/168  equal yes
+   k=154 cell=(2, 0, 0)  functional 671/1680  table 671/1680  equal yes
+   k=155 cell=(0, 6, 6)  functional -10/21  table -10/21  equal yes
+   k=156 cell=(3, 5, 1)  functional -3/8  table -3/8  equal yes
+   k=157 cell=(1, 4, 7)  functional 19/42  table 19/42  equal yes
+   k=158 cell=(4, 3, 2)  functional -25/24  table -25/24  equal yes
+   k=159 cell=(2, 2, 8)  functional -279/560  table -279/560  equal yes
+   k=160 cell=(0, 1, 3)  functional 67/588  table 67/588  equal yes
+   k=161 cell=(3, 0, 9)  functional 1  table 1  equal yes
+   k=162 cell=(1, 6, 4)  functional 31/168  table 31/168  equal yes
+   k=163 cell=(4, 5, 10)  functional -257/2352  table -257/2352  equal yes
+   k=164 cell=(2, 4, 5)  functional -31/112  table -31/112  equal yes
+   k=165 cell=(0, 3, 0)  functional 1  table 1  equal yes
+   k=166 cell=(3, 2, 6)  functional 263/588  table 263/588  equal yes
+   k=167 cell=(1, 1, 1)  functional 3/28  table 3/28  equal yes
+   k=168 cell=(4, 0, 7)  functional -15/56  table -15/56  equal yes
+   k=169 cell=(2, 6, 2)  functional -41/140  table -41/140  equal yes
+   k=170 cell=(0, 5, 8)  functional 1/168  table 1/168  equal yes
+   k=171 cell=(3, 4, 3)  functional 47/168  table 47/168  equal yes
+   k=172 cell=(1, 3, 9)  functional 1  table 1  equal yes
+   k=173 cell=(4, 2, 4)  functional 5/168  table 5/168  equal yes
+   k=174 cell=(2, 1, 10)  functional -23/392  table -23/392  equal yes
+   k=175 cell=(0, 0, 5)  functional 227/588  table 227/588  equal yes
+   k=176 cell=(3, 6, 0)  functional 17/84  table 17/84  equal yes
+   k=177 cell=(1, 5, 6)  functional -3  table -3  equal yes
+   k=178 cell=(4, 4, 1)  functional -31/168  table -31/168  equal yes
+   k=179 cell=(2, 3, 7)  functional 1  table 1  equal yes
+   k=180 cell=(0, 2, 2)  functional -19/120  table -19/120  equal yes
+   k=181 cell=(3, 1, 8)  functional 5/42  table 5/42  equal yes
+   k=182 cell=(1, 0, 3)  functional -11/168  table -11/168  equal yes
+   k=183 cell=(4, 6, 9)  functional -411/280  table -411/280  equal yes
+   k=184 cell=(2, 5, 4)  functional -1/3  table -1/3  equal yes
+   k=185 cell=(0, 4, 10)  functional 0  table 0  equal yes
+   k=186 cell=(3, 3, 5)  functional -87/560  table -87/560  equal yes
+   k=187 cell=(1, 2, 0)  functional -1447/1960  table -1447/1960  equal yes
+   k=188 cell=(4, 1, 6)  functional -87/56  table -87/56  equal yes
+   k=189 cell=(2, 0, 1)  functional 51/280  table 51/280  equal yes
+   k=190 cell=(0, 6, 7)  functional -89/1470  table -89/1470  equal yes
+   k=191 cell=(3, 5, 2)  functional 1  table 1  equal yes
+   k=192 cell=(1, 4, 8)  functional 1/12  table 1/12  equal yes
+   k=193 cell=(4, 3, 3)  functional 47/168  table 47/168  equal yes
+   k=194 cell=(2, 2, 9)  functional 1  table 1  equal yes
+   k=195 cell=(0, 1, 4)  functional 89/168  table 89/168  equal yes
+   k=196 cell=(3, 0, 10)  functional -1/98  table -1/98  equal yes
+   k=197 cell=(1, 6, 5)  functional -247/784  table -247/784  equal yes
+   k=198 cell=(4, 5, 0)  functional -1633/2352  table -1633/2352  equal yes
+   k=199 cell=(2, 4, 6)  functional -3/14  table -3/14  equal yes
+   k=200 cell=(0, 3, 1)  functional -323/1176  table -323/1176  equal yes
+   k=201 cell=(3, 2, 7)  functional -1/168  table -1/168  equal yes
+   k=202 cell=(1, 1, 2)  functional 43/56  table 43/56  equal yes
+   k=203 cell=(4, 0, 8)  functional -299/840  table -299/840  equal yes
+   k=204 cell=(2, 6, 3)  functional -11/21  table -11/21  equal yes
+   k=205 cell=(0, 5, 9)  functional 1  table 1  equal yes
+   k=206 cell=(3, 4, 4)  functional 5/56  table 5/56  equal yes
+   k=207 cell=(1, 3, 10)  functional 11/56  table 11/56  equal yes
+   k=208 cell=(4, 2, 5)  functional 41/168  table 41/168  equal yes
+   k=209 cell=(2, 1, 0)  functional 25/42  table 25/42  equal yes
+   k=210 cell=(0, 0, 6)  functional 31/84  table 31/84  equal yes
+   k=211 cell=(3, 6, 1)  functional 19/35  table 19/35  equal yes
+   k=212 cell=(1, 5, 7)  functional 1  table 1  equal yes
+   k=213 cell=(4, 4, 2)  functional 17/56  table 17/56  equal yes
+   k=214 cell=(2, 3, 8)  functional 1  table 1  equal yes
+   k=215 cell=(0, 2, 3)  functional 52/105  table 52/105  equal yes
+   k=216 cell=(3, 1, 9)  functional 1  table 1  equal yes
+   k=217 cell=(1, 0, 4)  functional 1/5  table 1/5  equal yes
+   k=218 cell=(4, 6, 10)  functional 65/392  table 65/392  equal yes
+   k=219 cell=(2, 5, 5)  functional -223/1470  table -223/1470  equal yes
+   k=220 cell=(0, 4, 0)  functional -65/168  table -65/168  equal yes
+   k=221 cell=(3, 3, 6)  functional 1  table 1  equal yes
+   k=222 cell=(1, 2, 1)  functional -13/147  table -13/147  equal yes
+   k=223 cell=(4, 1, 7)  functional 23/840  table 23/840  equal yes
+   k=224 cell=(2, 0, 2)  functional -9/28  table -9/28  equal yes
+   k=225 cell=(0, 6, 8)  functional -143/588  table -143/588  equal yes
+   k=226 cell=(3, 5, 3)  functional -1/42  table -1/42  equal yes
+   k=227 cell=(1, 4, 9)  functional -4  table -4  equal yes
+   k=228 cell=(4, 3, 4)  functional 3/14  table 3/14  equal yes
+   k=229 cell=(2, 2, 10)  functional -211/588  table -211/588  equal yes
+   k=230 cell=(0, 1, 5)  functional 33/70  table 33/70  equal yes
+   k=231 cell=(3, 0, 0)  functional -5/16  table -5/16  equal yes
+   k=232 cell=(1, 6, 6)  functional 1  table 1  equal yes
+   k=233 cell=(4, 5, 1)  functional -31/70  table -31/70  equal yes
+   k=234 cell=(2, 4, 7)  functional -253/840  table -253/840  equal yes
+   k=235 cell=(0, 3, 2)  functional -17/42  table -17/42  equal yes
+   k=236 cell=(3, 2, 8)  functional 29/84  table 29/84  equal yes
+   k=237 cell=(1, 1, 3)  functional -29/140  table -29/140  equal yes
+   k=238 cell=(4, 0, 9)  functional 1  table 1  equal yes
+   k=239 cell=(2, 6, 4)  functional -433/1680  table -433/1680  equal yes
+   k=240 cell=(0, 5, 10)  functional -59/336  table -59/336  equal yes
+   k=241 cell=(3, 4, 5)  functional 3/8  table 3/8  equal yes
+   k=242 cell=(1, 3, 0)  functional 1  table 1  equal yes
+   k=243 cell=(4, 2, 6)  functional 5/21  table 5/21  equal yes
+   k=244 cell=(2, 1, 1)  functional -61/105  table -61/105  equal yes
+   k=245 cell=(0, 0, 7)  functional -11/56  table -11/56  equal yes
+   k=246 cell=(3, 6, 2)  functional -73/105  table -73/105  equal yes
+   k=247 cell=(1, 5, 8)  functional 1  table 1  equal yes
+   k=248 cell=(4, 4, 3)  functional -9/20  table -9/20  equal yes
+   k=249 cell=(2, 3, 9)  functional -3  table -3  equal yes
+   k=250 cell=(0, 2, 4)  functional 197/336  table 197/336  equal yes
+   k=251 cell=(3, 1, 10)  functional 5/8  table 5/8  equal yes
+   k=252 cell=(1, 0, 5)  functional -9/28  table -9/28  equal yes
+   k=253 cell=(4, 6, 0)  functional 1/1176  table 1/1176  equal yes
+   k=254 cell=(2, 5, 6)  functional 11/14  table 11/14  equal yes
+   k=255 cell=(0, 4, 1)  functional 65/168  table 65/168  equal yes
+   k=256 cell=(3, 3, 7)  functional -17/84  table -17/84  equal yes
+   k=257 cell=(1, 2, 2)  functional 11/14  table 11/14  equal yes
+   k=258 cell=(4, 1, 8)  functional -5/112  table -5/112  equal yes
+   k=259 cell=(2, 0, 3)  functional 11/56  table 11/56  equal yes
+   k=260 cell=(0, 6, 9)  functional 1  table 1  equal yes
+   k=261 cell=(3, 5, 4)  functional -17/28  table -17/28  equal yes
+   k=262 cell=(1, 4, 10)  functional 2/7  table 2/7  equal yes
+   k=263 cell=(4, 3, 5)  functional -2/35  table -2/35  equal yes
+   k=264 cell=(2, 2, 0)  functional 23/28  table 23/28  equal yes
+   k=265 cell=(0, 1, 6)  functional 67/168  table 67/168  equal yes
+   k=266 cell=(3, 0, 1)  functional 37/105  table 37/105  equal yes
+   k=267 cell=(1, 6, 7)  functional -8/49  table -8/49  equal yes
+   k=268 cell=(4, 5, 2)  functional 1  table 1  equal yes
+   k=269 cell=(2, 4, 8)  functional 59/420  table 59/420  equal yes
+   k=270 cell=(0, 3, 3)  functional -181/840  table -181/840  equal yes
+   k=271 cell=(3, 2, 9)  functional -281/240  table -281/240  equal yes
+   k=272 cell=(1, 1, 4)  functional -269/420  table -269/420  equal yes
+   k=273 cell=(4, 0, 10)  functional 11/168  table 11/168  equal yes
+   k=274 cell=(2, 6, 5)  functional -16/21  table -16/21  equal yes
+   k=275 cell=(0, 5, 0)  functional -2161/2352  table -2161/2352  equal yes
+   k=276 cell=(3, 4, 6)  functional -23/294  table -23/294  equal yes
+   k=277 cell=(1, 3, 1)  functional 37/168  table 37/168  equal yes
+   k=278 cell=(4, 2, 7)  functional 449/840  table 449/840  equal yes
+   k=279 cell=(2, 1, 2)  functional 27/280  table 27/280  equal yes
+   k=280 cell=(0, 0, 8)  functional 1/2  table 1/2  equal yes
+   k=281 cell=(3, 6, 3)  functional 4/7  table 4/7  equal yes
+   k=282 cell=(1, 5, 9)  functional -1  table -1  equal yes
+   k=283 cell=(4, 4, 4)  functional -1/6  table -1/6  equal yes
+   k=284 cell=(2, 3, 10)  functional 1  table 1  equal yes
+   k=285 cell=(0, 2, 5)  functional -769/1470  table -769/1470  equal yes
+   k=286 cell=(3, 1, 0)  functional -23/70  table -23/70  equal yes
+   k=287 cell=(1, 0, 6)  functional 1  table 1  equal yes
+   k=288 cell=(4, 6, 1)  functional 131/168  table 131/168  equal yes
+   k=289 cell=(2, 5, 7)  functional -13/21  table -13/21  equal yes
+   k=290 cell=(0, 4, 2)  functional -67/168  table -67/168  equal yes
+   k=291 cell=(3, 3, 8)  functional -37/84  table -37/84  equal yes
+   k=292 cell=(1, 2, 3)  functional -337/840  table -337/840  equal yes
+   k=293 cell=(4, 1, 9)  functional 1  table 1  equal yes
+   k=294 cell=(2, 0, 4)  functional -7/12  table -7/12  equal yes
+   k=295 cell=(0, 6, 10)  functional 17/84  table 17/84  equal yes
+   k=296 cell=(3, 5, 5)  functional 209/1470  table 209/1470  equal yes
+   k=297 cell=(1, 4, 0)  functional 33/56  table 33/56  equal yes
+   k=298 cell=(4, 3, 6)  functional 1  table 1  equal yes
+   k=299 cell=(2, 2, 1)  functional 5/56  table 5/56  equal yes
+   k=300 cell=(0, 1, 7)  functional 53/147  table 53/147  equal yes
+   k=301 cell=(3, 0, 2)  functional -5/42  table -5/42  equal yes
+   k=302 cell=(1, 6, 8)  functional -17/42  table -17/42  equal yes
+   k=303 cell=(4, 5, 3)  functional 8/105  table 8/105  equal yes
+   k=304 cell=(2, 4, 9)  functional 1  table 1  equal yes
+   k=305 cell=(0, 3, 4)  functional -731/840  table -731/840  equal yes
+   k=306 cell=(3, 2, 10)  functional -19/84  table -19/84  equal yes
+   k=307 cell=(1, 1, 5)  functional -191/1960  table -191/1960  equal yes
+   k=308 cell=(4, 0, 0)  functional 65/168  table 65/168  equal yes
+   k=309 cell=(2, 6, 6)  functional 25/56  table 25/56  equal yes
+   k=310 cell=(0, 5, 1)  functional -53/140  table -53/140  equal yes
+   k=311 cell=(3, 4, 7)  functional -289/840  table -289/840  equal yes
+   k=312 cell=(1, 3, 2)  functional 13/28  table 13/28  equal yes
+   k=313 cell=(4, 2, 8)  functional 97/168  table 97/168  equal yes
+   k=314 cell=(2, 1, 3)  functional 47/294  table 47/294  equal yes
+   k=315 cell=(0, 0, 9)  functional -205/84  table -205/84  equal yes
+   k=316 cell=(3, 6, 4)  functional 43/84  table 43/84  equal yes
+   k=317 cell=(1, 5, 10)  functional 1  table 1  equal yes
+   k=318 cell=(4, 4, 5)  functional -25/84  table -25/84  equal yes
+   k=319 cell=(2, 3, 0)  functional -4  table -4  equal yes
+   k=320 cell=(0, 2, 6)  functional -1373/1176  table -1373/1176  equal yes
+   k=321 cell=(3, 1, 1)  functional 13/42  table 13/42  equal yes
+   k=322 cell=(1, 0, 7)  functional 73/1176  table 73/1176  equal yes
+   k=323 cell=(4, 6, 2)  functional 11/70  table 11/70  equal yes
+   k=324 cell=(2, 5, 8)  functional -109/98  table -109/98  equal yes
+   k=325 cell=(0, 4, 3)  functional 31/48  table 31/48  equal yes
+   k=326 cell=(3, 3, 9)  functional 145/336  table 145/336  equal yes
+   k=327 cell=(1, 2, 4)  functional -437/420  table -437/420  equal yes
+   k=328 cell=(4, 1, 10)  functional 31/168  table 31/168  equal yes
+   k=329 cell=(2, 0, 5)  functional 4/21  table 4/21  equal yes
+   k=330 cell=(0, 6, 0)  functional 43/280  table 43/280  equal yes
+   k=331 cell=(3, 5, 6)  functional 11/14  table 11/14  equal yes
+   k=332 cell=(1, 4, 1)  functional 5/21  table 5/21  equal yes
+   k=333 cell=(4, 3, 7)  functional -19/56  table -19/56  equal yes
+   k=334 cell=(2, 2, 2)  functional -97/168  table -97/168  equal yes
+   k=335 cell=(0, 1, 8)  functional 41/84  table 41/84  equal yes
+   k=336 cell=(3, 0, 3)  functional 17/42  table 17/42  equal yes
+   k=337 cell=(1, 6, 9)  functional 1  table 1  equal yes
+   k=338 cell=(4, 5, 4)  functional -5/28  table -5/28  equal yes
+   k=339 cell=(2, 4, 10)  functional 1/8  table 1/8  equal yes
+   k=340 cell=(0, 3, 5)  functional -23/112  table -23/112  equal yes
+   k=341 cell=(3, 2, 0)  functional 307/1680  table 307/1680  equal yes
+   k=342 cell=(1, 1, 6)  functional 1  table 1  equal yes
+   k=343 cell=(4, 0, 1)  functional -1/28  table -1/28  equal yes
+   k=344 cell=(2, 6, 7)  functional 71/168  table 71/168  equal yes
+   k=345 cell=(0, 5, 2)  functional 1  table 1  equal yes
+   k=346 cell=(3, 4, 8)  functional -41/490  table -41/490  equal yes
+   k=347 cell=(1, 3, 3)  functional -9/40  table -9/40  equal yes
+   k=348 cell=(4, 2, 9)  functional -439/240  table -439/240  equal yes
+   k=349 cell=(2, 1, 4)  functional -3/28  table -3/28  equal yes
+   k=350 cell=(0, 0, 10)  functional 25/42  table 25/42  equal yes
+   k=351 cell=(3, 6, 5)  functional 193/336  table 193/336  equal yes
+   k=352 cell=(1, 5, 0)  functional 1  table 1  equal yes
+   k=353 cell=(4, 4, 6)  functional 2/21  table 2/21  equal yes
+   k=354 cell=(2, 3, 1)  functional 1  table 1  equal yes
+   k=355 cell=(0, 2, 7)  functional 23/168  table 23/168  equal yes
+   k=356 cell=(3, 1, 2)  functional -39/140  table -39/140  equal yes
+   k=357 cell=(1, 0, 8)  functional 169/840  table 169/840  equal yes
+   k=358 cell=(4, 6, 3)  functional 57/112  table 57/112  equal yes
+   k=359 cell=(2, 5, 9)  functional 1  table 1  equal yes
+   k=360 cell=(0, 4, 4)  functional -65/168  table -65/168  equal yes
+   k=361 cell=(3, 3, 10)  functional 139/1176  table 139/1176  equal yes
+   k=362 cell=(1, 2, 5)  functional 41/1680  table 41/1680  equal yes
+   k=363 cell=(4, 1, 0)  functional -69/112  table -69/112  equal yes
+   k=364 cell=(2, 0, 6)  functional 25/56  table 25/56  equal yes
+   k=365 cell=(0, 6, 1)  functional -13/84  table -13/84  equal yes
+   k=366 cell=(3, 5, 7)  functional -11/140  table -11/140  equal yes
+   k=367 cell=(1, 4, 2)  functional 13/14  table 13/14  equal yes
+   k=368 cell=(4, 3, 8)  functional -177/280  table -177/280  equal yes
+   k=369 cell=(2, 2, 3)  functional 209/560  table 209/560  equal yes
+   k=370 cell=(0, 1, 9)  functional -215/84  table -215/84  equal yes
+   k=371 cell=(3, 0, 4)  functional 33/56  table 33/56  equal yes
+   k=372 cell=(1, 6, 10)  functional -41/84  table -41/84  equal yes
+   k=373 cell=(4, 5, 5)  functional -77/120  table -77/120  equal yes
+   k=374 cell=(2, 4, 0)  functional 219/280  table 219/280  equal yes
+   k=375 cell=(0, 3, 6)  functional 1  table 1  equal yes
+   k=376 cell=(3, 2, 1)  functional -137/1960  table -137/1960  equal yes
+   k=377 cell=(1, 1, 7)  functional -13/28  table -13/28  equal yes
+   k=378 cell=(4, 0, 2)  functional 19/56  table 19/56  equal yes
+   k=379 cell=(2, 6, 8)  functional -53/588  table -53/588  equal yes
+   k=380 cell=(0, 5, 3)  functional -211/1176  table -211/1176  equal yes
+   k=381 cell=(3, 4, 9)  functional 1  table 1  equal yes
+   k=382 cell=(1, 3, 4)  functional 19/840  table 19/840  equal yes
+   k=383 cell=(4, 2, 10)  functional 5/24  table 5/24  equal yes
+   k=384 cell=(2, 1, 5)  functional -59/840  table -59/840  equal yes
+[15] number of roots where functional and table agree  (paper.md line 131)
+      computed: 385
+      paper:    385
+      equal:    yes
+[16] line sums, axis 1 (one per (j, l))  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[17] line sums, axis 2 (one per (i, l))  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[18] line sums, axis 3 (one per (i, j))  (paper.md line 49)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[19] Lemma T's bound: min y >= -(p-1), p the first size  (paper.md line 109)
+      left:     -4
+      right:    -4
+      left >= right holds: yes
+[20] maximum of 11760 y  (paper.md line 402)
+      computed: 11760
+      paper:    11760
+      equal:    yes
+[21] minimum of 11760 y  (paper.md line 402)
+      computed: -47040
+      paper:    -47040
+      equal:    yes
+[22] (m, smallest prime, box sizes, p, q, r) of the proof  (paper.md line 133)
+      computed: (385, 5, 5, 7, 11, 5, 7, 11)
+      paper:    (385, 5, 5, 7, 11, 5, 7, 11)
+      equal:    yes
+-- 1c. maximum, tight set
+[23] maximum of y (the normalisation max = 1)  (paper.md line 137)
+      computed: 1
+      paper:    1
+      equal:    yes
+[24] minimum of y, and the table's  (paper.md line 145)
+      computed: -4
+      paper:    -4
+      equal:    yes
+   tight set computed, exponents: (2, 4, 7, 11, 12, 29, 39, 40, 62, 72, 73, 74, 88, 95, 107, 109, 114, 117, 122, 142, 150, 161, 165, 172, 179, 191, 194, 205, 212, 214, 216, 221, 232, 238, 242, 247, 260, 268, 284, 287, 293, 298, 304, 317, 337, 342, 345, 352, 354, 359, 375, 381)
+   tight set computed, cells: ((1, 5, 1), (2, 3, 2), (1, 0, 9), (3, 3, 0), (1, 2, 6), (2, 6, 9), (2, 3, 3), (0, 2, 9), (1, 1, 9), (1, 5, 3), (4, 4, 9), (2, 3, 4), (4, 3, 0), (0, 3, 9), (1, 5, 4), (2, 3, 5), (2, 5, 2), (1, 2, 9), (1, 4, 6), (1, 5, 5), (0, 4, 9), (3, 0, 9), (0, 3, 0), (1, 3, 9), (2, 3, 7), (3, 5, 2), (2, 2, 9), (0, 5, 9), (1, 5, 7), (2, 3, 8), (3, 1, 9), (3, 3, 6), (1, 6, 6), (4, 0, 9), (1, 3, 0), (1, 5, 8), (0, 6, 9), (4, 5, 2), (2, 3, 10), (1, 0, 6), (4, 1, 9), (4, 3, 6), (2, 4, 9), (1, 5, 10), (1, 6, 9), (1, 1, 6), (0, 5, 2), (1, 5, 0), (2, 3, 1), (2, 5, 9), (0, 3, 6), (3, 4, 9))
+[25] S = {y = 1}, and the paper's S  (paper.md line 402)
+      computed: (2, 4, 7, 11, 12, 29, 39, 40, 62, 72, 73, 74, 88, 95, 107, 109, 114, 117, 122, 142, 150, 161, 165, 172, 179, 191, 194, 205, 212, 214, 216, 221, 232, 238, 242, 247, 260, 268, 284, 287, 293, 298, 304, 317, 337, 342, 345, 352, 354, 359, 375, 381)
+      paper:    (2, 4, 7, 11, 12, 29, 39, 40, 62, 72, 73, 74, 88, 95, 107, 109, 114, 117, 122, 142, 150, 161, 165, 172, 179, 191, 194, 205, 212, 214, 216, 221, 232, 238, 242, 247, 260, 268, 284, 287, 293, 298, 304, 317, 337, 342, 345, 352, 354, 359, 375, 381)
+      equal:    yes
+[26] |S|, and the table's  (paper.md line 145)
+      computed: 52
+      paper:    52
+      equal:    yes
+[27] the origin is not in F: y(0) and 1  (paper.md line 33)
+      left:     0
+      right:    1
+      left != right holds: yes
+-- 2. rank of S and the relations (matrix 240 x 52)
+[28] rank of S (fraction-free elimination, rows = roots)  (paper.md line 149)
+      computed: 51
+      paper:    51
+      equal:    yes
+[29] rank by the rational elimination of the transposed matrix agrees  (paper.md line 39)
+      computed: 51
+      paper:    51
+      equal:    yes
+[30] rank is one less than |S|  (paper.md line 149)
+      computed: 51
+      paper:    51
+      equal:    yes
+[31] dimension of the relation space (H2)  (paper.md line 40)
+      computed: 1
+      paper:    1
+      equal:    yes
+   primitive generator computed: 2:1 4:-1 7:-2 11:1 12:-1 29:1 39:-1 40:1 62:-2 72:1 73:1 74:-1 88:1 95:1 107:1 109:-1 114:-1 117:-1 122:-1 142:1 150:2 161:-1 165:1 172:-1 179:-1 191:-1 194:1 205:1 212:1 214:-1 216:-1 221:1 232:-1 238:-1 242:1 247:1 260:1 268:-1 284:-1 287:-1 293:-1 298:1 304:2 317:1 337:-1 342:-1 345:-1 352:1 354:-1 359:1 375:1 381:1
+   the paper's generator is the opposite one; the computed one is negated from here on
+[32] the relation a (up to the sign stated above)  (paper.md line 402)
+      computed: 2:-1 4:1 7:2 11:-1 12:1 29:-1 39:1 40:-1 62:2 72:-1 73:-1 74:1 88:-1 95:-1 107:-1 109:1 114:1 117:1 122:1 142:-1 150:-2 161:1 165:-1 172:1 179:1 191:1 194:-1 205:-1 212:-1 214:1 216:1 221:-1 232:1 238:1 242:-1 247:-1 260:-1 268:1 284:1 287:1 293:1 298:-1 304:-2 317:-1 337:1 342:1 345:1 352:-1 354:1 359:-1 375:-1 381:-1
+      paper:    2:-1 4:1 7:2 11:-1 12:1 29:-1 39:1 40:-1 62:2 72:-1 73:-1 74:1 88:-1 95:-1 107:-1 109:1 114:1 117:1 122:1 142:-1 150:-2 161:1 165:-1 172:1 179:1 191:1 194:-1 205:-1 212:-1 214:1 216:1 221:-1 232:1 238:1 242:-1 247:-1 260:-1 268:1 284:1 287:1 293:1 298:-1 304:-2 317:-1 337:1 342:1 345:1 352:-1 354:1 359:-1 375:-1 381:-1
+      equal:    yes
+[33] sum of a_w w in the power basis  (paper.md line 35)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[34] sum of a_w w with the paper's a  (paper.md line 402)
+      computed: (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      paper:    (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+      equal:    yes
+[35] gcd of the paper's a (primitive)  (paper.md line 40)
+      computed: 1
+      paper:    1
+      equal:    yes
+[36] sum of the entries of a  (paper.md line 35)
+      computed: 0
+      paper:    0
+      equal:    yes
+   support 52, multiplicities of the entries: -2:2 -1:24 1:24 2:2
+[37] set of entries of a, and Section 5's set  (paper.md line 137)
+      left:     {-2, -1, 1, 2}
+      right:    {-2, -1, 0, 1, 2}
+      left subset right holds: yes
+[38] size of the support of a  (paper.md line 149)
+      computed: 52
+      paper:    52
+      equal:    yes
+   p(j,l) = a(0,j,l):                         ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0), (-1, 0, 0, 0, 0, 0, -1, 0, 0, -1, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0), (0, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0))
+   q(i,l) = a(i,0,l)-a(0,0,l):                ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 1, 0, 0, 2, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0))
+   c(i,j) = a(i,j,0)-a(0,j,0)-a(i,0,0)+a(0,0,0): ((0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, -1, 0), (0, 0, 0, 1, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0))
+[39] cells where a(i,j,l) = p(j,l) + q(i,l) + c(i,j) fails (a is a sum of line indicators)  (paper.md line 49)
+      computed: ()
+      paper:    ()
+      equal:    yes
+-- 3. the lattice L_m = Z[zeta_m] = Z^phi in the power basis (paper.md 21), d, alpha, h
+   every d >= 2 that divides a positive and a negative entry of a: (2)
+[40] (H3) the paper's d, and that list  (paper.md line 149)
+      left:     2
+      right:    (2)
+      left in right holds: yes
+[41] d in Section 5  (paper.md line 137)
+      computed: 2
+      paper:    2
+      equal:    yes
+   positive entries divisible by d at (7, 62), negative ones at (150, 304)
+   c_w = (a_w mod d)/d: 2:1/2 4:1/2 7:0 11:1/2 12:1/2 29:1/2 39:1/2 40:1/2 62:0 72:1/2 73:1/2 74:1/2 88:1/2 95:1/2 107:1/2 109:1/2 114:1/2 117:1/2 122:1/2 142:1/2 150:0 161:1/2 165:1/2 172:1/2 179:1/2 191:1/2 194:1/2 205:1/2 212:1/2 214:1/2 216:1/2 221:1/2 232:1/2 238:1/2 242:1/2 247:1/2 260:1/2 268:1/2 284:1/2 287:1/2 293:1/2 298:1/2 304:0 317:1/2 337:1/2 342:1/2 345:1/2 352:1/2 354:1/2 359:1/2 375:1/2 381:1/2
+[42] h = sum of c_w, and the table's h  (paper.md line 145)
+      computed: 24
+      paper:    24
+      equal:    yes
+[43] h is positive  (paper.md line 43)
+      left:     24
+      right:    0
+      left > right holds: yes
+[44] denominator of h  (paper.md line 43)
+      computed: 1
+      paper:    1
+      equal:    yes
+   alpha = sum of c_w w, power basis: (0, 1, 0, 0, 0, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 0, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 1, 0, 1, -1, 0, 1, 0, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -2, 1, 0, 0, 1, 0, 0, 1, -1, -1, 1, 0, -1, 1, 0, -1, 1, 0, -1, 0, 1, 1, 0, 0, 0, 0, 0, -1, 1, 1, 0, -2, 0, 1, -1, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, -1, 0, 0, -1, -1, 1, -1, -1, 1, 0, -1, 1, 1, 0, -1, 0, 0, 1, 0, -1, 1, 1, -1, -1, 1, 1, -1, 0, 1, 0, 0, 0, -1, 0, 1, 0, 0, 1, -1, -1, 1, -1, 1, 1, 0, -1, 1, -1, 0, 0, 0, 0, 1, -2, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 1, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, -1, 1, 1, 0, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1)
+[45] alpha in L_m: largest denominator of its coordinates  (paper.md line 43)
+      computed: 1
+      paper:    1
+      equal:    yes
+[46] largest denominator of (r_w - a_w)/d  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+[47] sum of ((r_w - a_w)/d) w, and alpha  (paper.md line 45)
+      computed: (0, 1, 0, 0, 0, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 0, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 1, 0, 1, -1, 0, 1, 0, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -2, 1, 0, 0, 1, 0, 0, 1, -1, -1, 1, 0, -1, 1, 0, -1, 1, 0, -1, 0, 1, 1, 0, 0, 0, 0, 0, -1, 1, 1, 0, -2, 0, 1, -1, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, -1, 0, 0, -1, -1, 1, -1, -1, 1, 0, -1, 1, 1, 0, -1, 0, 0, 1, 0, -1, 1, 1, -1, -1, 1, 1, -1, 0, 1, 0, 0, 0, -1, 0, 1, 0, 0, 1, -1, -1, 1, -1, 1, 1, 0, -1, 1, -1, 0, 0, 0, 0, 1, -2, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 1, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, -1, 1, 1, 0, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1)
+      paper:    (0, 1, 0, 0, 0, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 0, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 1, 0, 1, -1, 0, 1, 0, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -2, 1, 0, 0, 1, 0, 0, 1, -1, -1, 1, 0, -1, 1, 0, -1, 1, 0, -1, 0, 1, 1, 0, 0, 0, 0, 0, -1, 1, 1, 0, -2, 0, 1, -1, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, -1, 0, 0, -1, -1, 1, -1, -1, 1, 0, -1, 1, 1, 0, -1, 0, 0, 1, 0, -1, 1, 1, -1, -1, 1, 1, -1, 0, 1, 0, 0, 0, -1, 0, 1, 0, 0, 1, -1, -1, 1, -1, 1, 1, 0, -1, 1, -1, 0, 0, 0, 0, 1, -2, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 1, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, -1, 1, 1, 0, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1)
+      equal:    yes
+[48] sum of (r_w - a_w)/d, and h  (paper.md line 45)
+      computed: 24
+      paper:    24
+      equal:    yes
+[49] alpha in hF: smallest c_w >= 0 (c_w supported on S, sum h)  (paper.md line 45)
+      left:     0
+      right:    0
+      left >= right holds: yes
+[50] alpha/h is a convex combination of S: sum of c_w/h  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+[51] y(alpha), from the coordinates of alpha, and h  (paper.md line 45)
+      computed: 24
+      paper:    24
+      equal:    yes
+   [the paper prints no coordinates of alpha for this row: nothing to compare]
+-- 3b. no decomposition into h lattice points of C_m
+   size of an exhaustive search: multisets of 24 of the 386 lattice points (roots and 0): 388870189351865533592187420798769166865; of 24 of the 52 tight roots: 25778699578994555700
+   NOT SEARCHED (too large). What follows is the paper's CERTIFICATE, checked step by step.
+   step 1 [cited, not computed]: the lattice points of C_m are the roots and 0 (paper.md 47, Corollary 9 of [BH06])
+   step 2: a sum of h lattice points equal to alpha has total y = h, each term at most 1
+[52] largest y on the roots outside S and on 0, and 1 (so every term is in S)  (paper.md line 33)
+      left:     13/14
+      right:    1
+      left < right holds: yes
+[53] y(alpha) = h  (paper.md line 33)
+      computed: 24
+      paper:    24
+      equal:    yes
+   step 3: all rational n on S with sum of n_w w = alpha, by elimination (matrix 240 x 53)
+[54] the system has a solution  (paper.md line 45)
+      computed: yes
+      paper:    yes
+      equal:    yes
+[55] free parameters of the solution  (paper.md line 45)
+      computed: 1
+      paper:    1
+      equal:    yes
+   particular solution p: 2:0 4:1 7:1 11:0 12:1 29:0 39:1 40:0 62:1 72:0 73:0 74:1 88:0 95:0 107:0 109:1 114:1 117:1 122:1 142:0 150:-1 161:1 165:0 172:1 179:1 191:1 194:0 205:0 212:0 214:1 216:1 221:0 232:1 238:1 242:0 247:0 260:0 268:1 284:1 287:1 293:1 298:0 304:-1 317:0 337:1 342:1 345:1 352:0 354:1 359:0 375:0 381:0
+[56] sum of p_w w, and alpha  (paper.md line 45)
+      computed: (0, 1, 0, 0, 0, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 0, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 1, 0, 1, -1, 0, 1, 0, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -2, 1, 0, 0, 1, 0, 0, 1, -1, -1, 1, 0, -1, 1, 0, -1, 1, 0, -1, 0, 1, 1, 0, 0, 0, 0, 0, -1, 1, 1, 0, -2, 0, 1, -1, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, -1, 0, 0, -1, -1, 1, -1, -1, 1, 0, -1, 1, 1, 0, -1, 0, 0, 1, 0, -1, 1, 1, -1, -1, 1, 1, -1, 0, 1, 0, 0, 0, -1, 0, 1, 0, 0, 1, -1, -1, 1, -1, 1, 1, 0, -1, 1, -1, 0, 0, 0, 0, 1, -2, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 1, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, -1, 1, 1, 0, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1)
+      paper:    (0, 1, 0, 0, 0, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 0, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 1, 0, 1, -1, 0, 1, 0, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -2, 1, 0, 0, 1, 0, 0, 1, -1, -1, 1, 0, -1, 1, 0, -1, 1, 0, -1, 0, 1, 1, 0, 0, 0, 0, 0, -1, 1, 1, 0, -2, 0, 1, -1, -1, 1, 0, 0, -1, 0, 0, 1, -1, 0, 1, 0, -1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, -1, 0, 0, -1, -1, 1, -1, -1, 1, 0, -1, 1, 1, 0, -1, 0, 0, 1, 0, -1, 1, 1, -1, -1, 1, 1, -1, 0, 1, 0, 0, 0, -1, 0, 1, 0, 0, 1, -1, -1, 1, -1, 1, 1, 0, -1, 1, -1, 0, 0, 0, 0, 1, -2, 0, 0, 0, -1, 0, 0, 1, -1, 0, 1, 1, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1, 1, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, -1, 1, 1, 0, -1, 1, 0, 0, 0, 0, 0, 1, -1, -1)
+      equal:    yes
+   step 4: n = p + t a >= 0; bound on t from each entry
+   w=2: 0 + (-1) t >= 0 gives t <= 0
+   w=4: 1 + (1) t >= 0 gives t >= -1
+   w=7: 1 + (2) t >= 0 gives t >= -1/2
+   w=11: 0 + (-1) t >= 0 gives t <= 0
+   w=12: 1 + (1) t >= 0 gives t >= -1
+   w=29: 0 + (-1) t >= 0 gives t <= 0
+   w=39: 1 + (1) t >= 0 gives t >= -1
+   w=40: 0 + (-1) t >= 0 gives t <= 0
+   w=62: 1 + (2) t >= 0 gives t >= -1/2
+   w=72: 0 + (-1) t >= 0 gives t <= 0
+   w=73: 0 + (-1) t >= 0 gives t <= 0
+   w=74: 1 + (1) t >= 0 gives t >= -1
+   w=88: 0 + (-1) t >= 0 gives t <= 0
+   w=95: 0 + (-1) t >= 0 gives t <= 0
+   w=107: 0 + (-1) t >= 0 gives t <= 0
+   w=109: 1 + (1) t >= 0 gives t >= -1
+   w=114: 1 + (1) t >= 0 gives t >= -1
+   w=117: 1 + (1) t >= 0 gives t >= -1
+   w=122: 1 + (1) t >= 0 gives t >= -1
+   w=142: 0 + (-1) t >= 0 gives t <= 0
+   w=150: -1 + (-2) t >= 0 gives t <= -1/2
+   w=161: 1 + (1) t >= 0 gives t >= -1
+   w=165: 0 + (-1) t >= 0 gives t <= 0
+   w=172: 1 + (1) t >= 0 gives t >= -1
+   w=179: 1 + (1) t >= 0 gives t >= -1
+   w=191: 1 + (1) t >= 0 gives t >= -1
+   w=194: 0 + (-1) t >= 0 gives t <= 0
+   w=205: 0 + (-1) t >= 0 gives t <= 0
+   w=212: 0 + (-1) t >= 0 gives t <= 0
+   w=214: 1 + (1) t >= 0 gives t >= -1
+   w=216: 1 + (1) t >= 0 gives t >= -1
+   w=221: 0 + (-1) t >= 0 gives t <= 0
+   w=232: 1 + (1) t >= 0 gives t >= -1
+   w=238: 1 + (1) t >= 0 gives t >= -1
+   w=242: 0 + (-1) t >= 0 gives t <= 0
+   w=247: 0 + (-1) t >= 0 gives t <= 0
+   w=260: 0 + (-1) t >= 0 gives t <= 0
+   w=268: 1 + (1) t >= 0 gives t >= -1
+   w=284: 1 + (1) t >= 0 gives t >= -1
+   w=287: 1 + (1) t >= 0 gives t >= -1
+   w=293: 1 + (1) t >= 0 gives t >= -1
+   w=298: 0 + (-1) t >= 0 gives t <= 0
+   w=304: -1 + (-2) t >= 0 gives t <= -1/2
+   w=317: 0 + (-1) t >= 0 gives t <= 0
+   w=337: 1 + (1) t >= 0 gives t >= -1
+   w=342: 1 + (1) t >= 0 gives t >= -1
+   w=345: 1 + (1) t >= 0 gives t >= -1
+   w=352: 0 + (-1) t >= 0 gives t <= 0
+   w=354: 1 + (1) t >= 0 gives t >= -1
+   w=359: 0 + (-1) t >= 0 gives t <= 0
+   w=375: 0 + (-1) t >= 0 gives t <= 0
+   w=381: 0 + (-1) t >= 0 gives t <= 0
+   t lies in [-1/2, -1/2]
+[57] the interval for t is one point: lower end, upper end  (paper.md line 45)
+      computed: -1/2
+      paper:    -1/2
+      equal:    yes
+   step 5: search over the remaining candidates, size 1
+   the only nonnegative rational solution n: 2:1/2 4:1/2 7:0 11:1/2 12:1/2 29:1/2 39:1/2 40:1/2 62:0 72:1/2 73:1/2 74:1/2 88:1/2 95:1/2 107:1/2 109:1/2 114:1/2 117:1/2 122:1/2 142:1/2 150:0 161:1/2 165:1/2 172:1/2 179:1/2 191:1/2 194:1/2 205:1/2 212:1/2 214:1/2 216:1/2 221:1/2 232:1/2 238:1/2 242:1/2 247:1/2 260:1/2 268:1/2 284:1/2 287:1/2 293:1/2 298:1/2 304:0 317:1/2 337:1/2 342:1/2 345:1/2 352:1/2 354:1/2 359:1/2 375:1/2 381:1/2
+[58] n, and c  (paper.md line 45)
+      computed: 2:1/2 4:1/2 7:0 11:1/2 12:1/2 29:1/2 39:1/2 40:1/2 62:0 72:1/2 73:1/2 74:1/2 88:1/2 95:1/2 107:1/2 109:1/2 114:1/2 117:1/2 122:1/2 142:1/2 150:0 161:1/2 165:1/2 172:1/2 179:1/2 191:1/2 194:1/2 205:1/2 212:1/2 214:1/2 216:1/2 221:1/2 232:1/2 238:1/2 242:1/2 247:1/2 260:1/2 268:1/2 284:1/2 287:1/2 293:1/2 298:1/2 304:0 317:1/2 337:1/2 342:1/2 345:1/2 352:1/2 354:1/2 359:1/2 375:1/2 381:1/2
+      paper:    2:1/2 4:1/2 7:0 11:1/2 12:1/2 29:1/2 39:1/2 40:1/2 62:0 72:1/2 73:1/2 74:1/2 88:1/2 95:1/2 107:1/2 109:1/2 114:1/2 117:1/2 122:1/2 142:1/2 150:0 161:1/2 165:1/2 172:1/2 179:1/2 191:1/2 194:1/2 205:1/2 212:1/2 214:1/2 216:1/2 221:1/2 232:1/2 238:1/2 242:1/2 247:1/2 260:1/2 268:1/2 284:1/2 287:1/2 293:1/2 298:1/2 304:0 317:1/2 337:1/2 342:1/2 345:1/2 352:1/2 354:1/2 359:1/2 375:1/2 381:1/2
+      equal:    yes
+[59] sum of n_w, and h  (paper.md line 45)
+      computed: 24
+      paper:    24
+      equal:    yes
+   entries of n that are not integers: 48, at (2, 4, 11, 12, 29, 39, 40, 72, 73, 74, 88, 95, 107, 109, 114, 117, 122, 142, 161, 165, 172, 179, 191, 194, 205, 212, 214, 216, 221, 232, 238, 242, 247, 260, 268, 284, 287, 293, 298, 317, 337, 342, 345, 352, 354, 359, 375, 381)
+[60] number of non-integer entries of n is positive, so no decomposition exists  (paper.md line 45)
+      left:     48
+      right:    0
+      left > right holds: yes
+   step 6: Lemma E's own argument, entry by entry
+[61] c_w at the entry 2 of a, w = 7  (paper.md line 45)
+      computed: 0
+      paper:    0
+      equal:    yes
+[62] c_w at the entry -2 of a, w = 150  (paper.md line 45)
+      computed: 0
+      paper:    0
+      equal:    yes
+[63] some entry of a is not divisible by d  (paper.md line 45)
+      computed: yes
+      paper:    yes
+      equal:    yes
+
+======================================================================
+SUMMARY
+face: 63 comparisons, 0 not equal: all equal
+cited and not computed in every row: Phi_m irreducible, every root a vertex, lattice points of C_m are the roots and 0 (H1)
+exit code 0

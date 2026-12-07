@@ -1,0 +1,18 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+PARI version [2, 15, 4]
+deg Phi_105 = 48  (expect 48): 1
+Phi irreducible: 1  x^105=1 mod Phi: 1
+max y(root) = 1  (<=1: 1)
+#tight = 49  (49: 1)  equals claimed T: 1
+y(alpha) = 13  (13: 1)
+sum lambda = 13  lambda>=0: 1  alpha = sum lambda root: 1
+support of lambda inside tight set: 1
+rank of tight (v,1) matrix = 48  kernel dim = 1
+a in kernel: 1  sum a = 0  a primitive (gcd 1): 1
+kernel is spanned by a: 1
+A*c0 = (alpha,13): 1
+c0 + t a >= 0 requires 1/2 <= t <= 1/2   (a_j=0 entries nonneg: 1)
+forces t = 1/2: 1
+unique nonneg rep c = c0 + a/2 >= 0: 1   entries in {0,1/2,1,..}: denominators [1, 2]
+c is integral: 0   (NOT integral => alpha not a sum of 13 tight roots)
+integral rep exists: 0

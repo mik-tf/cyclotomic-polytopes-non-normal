@@ -1,0 +1,40 @@
+kit start 2026-12-02T16:30:16Z
+ 16:30:16 up 4 days, 22:05, 39 users,  load average: 1.04, 1.10, 1.10
+load5 1.10
+checkout HEAD b712f43831e58e353f0e68d8d728c9d5049a7c17, expected b712f43831e58e353f0e68d8d728c9d5049a7c17
+git head of the checkout: b712f43831e58e353f0e68d8d728c9d5049a7c17
+paper.md sha256 81a690dcbecbcfd1582fd3f305730fe2bfd9868e432c2215c8cc166eab61606b
+import numpy exit code 0
+import sympy exit code 0
+== compare_inputs: compare_inputs.py paper.md code/g4/res/pairs_105_23_s11.json code/g2/res/hit_385.json
+exit 0
+program sha256 3ba07c7c7bf2e869b26b4f41d38b46410a4a0769d8e6f513eaa04f7bcdf6fff4
+data    sha256 81a690dcbecbcfd1582fd3f305730fe2bfd9868e432c2215c8cc166eab61606b
+output  sha256 edb6d550b4b3176acc467909ef02331645db39372bf2fb2395222f6043aa4409
+== check2_facet: check2.py paper.md facet
+exit 0
+program sha256 14600df7fa89d01c3ce7409d9b5f839f9b07dc56ecb7da659224a5c58e9fe1e3
+data    sha256 81a690dcbecbcfd1582fd3f305730fe2bfd9868e432c2215c8cc166eab61606b
+output  sha256 feeaa8d8ac18ae5c6a45b662f5a0448c20a5b93929640a4806e850b8b500b197
+== check2_B: check2.py paper.md B
+exit 0
+program sha256 14600df7fa89d01c3ce7409d9b5f839f9b07dc56ecb7da659224a5c58e9fe1e3
+data    sha256 81a690dcbecbcfd1582fd3f305730fe2bfd9868e432c2215c8cc166eab61606b
+output  sha256 f29a7b09a0a05edf21a2e5fec605b5f9d43edd8652bf4d17df05ecc2a161dd15
+== check2_385: check2.py paper.md 385
+exit 0
+program sha256 14600df7fa89d01c3ce7409d9b5f839f9b07dc56ecb7da659224a5c58e9fe1e3
+data    sha256 81a690dcbecbcfd1582fd3f305730fe2bfd9868e432c2215c8cc166eab61606b
+output  sha256 dd34bccd22b47b20f1d2d02c440ba1f8fc1590122c66f949b184a2dcd93b91b9
+== verify_385: verify.py code/g2/res/hit_385.json
+exit 0
+program sha256 f66935e5d20b98b8b36a290f52adf5d6de1bbc44a4adb38f56c372d8e9929e19
+data    sha256 4a4accbe1b802d0b09c6827f4383c05a8a8833e2b49ff408094e6dccd8ca3329
+output  sha256 50619608fd83d48fbe5ebe81ff077f4059d32a17673a5cba0bf615719455193d
+== r4_B: r4.py code/g4/res/pairs_105_23_s11.json 5 7
+exit 0
+program sha256 4d542bb4b35150c20ff382f8b17d9e4595141e7e493a326c070e74aa5cfe37da
+data    sha256 69cc3193d3953cd512a6eac10ac76c3016e5b32180cc92f8d50d8d3f562f209c
+output  sha256 2a5ace1e62468fa2a72bc4a2665913c5ac69d30be87fbf685cb887e18dc00eab
+all done, skipped 0, failed: none
+end 2026-12-02T16:30:20Z exit 0
