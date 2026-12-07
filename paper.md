@@ -215,7 +215,7 @@ Cyclotomic polytopes are studied by Beck and Hoşten [BH06], who prove the latti
 
 The exact checkers, the face certificates and the Lean tree accompany this article: the certificates of Appendix A as JSON, the verification programs named in Section 5, the search code, and the Lean 4 tree for Section 6 with its generator.
 
-The code and data are archived at <https://github.com/mik-tf/cyclotomic-polytopes-non-normal> (DOI: to be assigned): the files described above and the build records in `records/`.
+The code and data are archived at <https://github.com/mik-tf/cyclotomic-polytopes-non-normal> and Zenodo (<https://doi.org/10.5281/zenodo.24940663>, DOI 10.5281/zenodo.24940663): the files described above and the build records in `records/`.
 
 # Acknowledgements {#sec.ack .unnumbered}
 

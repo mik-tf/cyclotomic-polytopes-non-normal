@@ -18,7 +18,7 @@ date_footer: "YYYY-MM-DD"
 header_title: "Why do some root-of-unity polytopes fail to decompose?"
 ---
 
-DOI of this text: [doi:10.5281/zenodo.NNNNNNNN](https://doi.org/10.5281/zenodo.NNNNNNNN) (to be added)
+DOI of this text: [doi:10.5281/zenodo.24940663](https://doi.org/10.5281/zenodo.24940663)
 
 Take the complex numbers whose $m$-th power is $1$, known as the $m$-th roots of unity, and place them inside the natural grid of integer combinations they generate. The solid shape stretched tightly around these points is called the *cyclotomic polytope* $C_m$. For years it was known that $C_m$ behaves cleanly whenever $m$ has at most two odd prime factors, while the very first case with three odd primes, $m = 105 = 3 \times 5 \times 7$, remained open. Our research paper proves that $C_m$ fails a fundamental whole-number packing property called *normality* at $m = 105$ and for every odd $m$ with at least three distinct prime factors that is divisible by $3$ or by $385 = 5 \times 7 \times 11$.
 
@@ -105,7 +105,7 @@ Gemini (Google) was used in December 2026, under the author's direction, for dra
 
 # Read the research paper {#sec.read .unnumbered}
 
-This introductory text accompanies *Non-normal cyclotomic polytopes for odd m with at least three distinct primes and 3 | m or 385 | m*, by Michaël Perreault, stored in the same repository (`paper.md` and `cyclotomic-polytopes-non-normal.pdf`) under the paper's archive record ([doi:10.5281/zenodo.NNNNNNNN](https://doi.org/10.5281/zenodo.NNNNNNNN)).
+This introductory text accompanies *Non-normal cyclotomic polytopes for odd m with at least three distinct primes and 3 | m or 385 | m*, by Michaël Perreault, stored in the same repository (`paper.md` and `cyclotomic-polytopes-non-normal.pdf`) under the paper's archive record ([doi:10.5281/zenodo.24940663](https://doi.org/10.5281/zenodo.24940663)).
 
 # References {#sec.refs .unnumbered}
 

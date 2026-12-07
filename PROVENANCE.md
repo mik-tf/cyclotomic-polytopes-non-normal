@@ -16,6 +16,7 @@ The timeline from the first draft to the checked result, each step with its date
 | 2026-12-02 | Build records of tree `b712f43` (`records/build-2026-12-02/RECORD.txt` and `records/build-2026-12-02/lean/RECORD.txt`). | 9cf3318, c12d754 |
 | 2026-12-02 | Referee round 10 (`ACCEPT`, `CONVERGING: yes`), round 11 to 19 refinements, release metadata files (`README.md`, `CITATION.cff`, `.zenodo.json`), and writing review fixes. | c12d754..1242949 |
 | 2026-12-07 | Pre-release verification rerun, fresh arXiv news check, bundled `intro/` text with 3 vector figures, unified Latin Modern typography, split Section 5 tables, machine-readable `code/certificates/c385_face.json`, clean LaTeX Appendix A (0 overfull boxes, 0 orphan pages), recorded Python 3.12.3 + package versions (`records/build-2026-12-07/`), and updated referee/gate records. | release prep |
+| 2026-12-07 | Public release v1.0 archived on Zenodo and concept DOI 10.5281/zenodo.24940663 stamped into paper, bundled intro, CITATION.cff, README.md, and rebuilt PDFs (v1.0.1). | v1.0.1 |
 
 ## What was computed, and where it is recorded
 
@@ -29,9 +30,9 @@ The timeline from the first draft to the checked result, each step with its date
 
 | Artifact | SHA-256 |
 |---|---|
-| `paper.md` | `da7931a8285c331f53020580138eae0244c1e388dbb3c4c95702a908cd81ff6e` |
+| `paper.md` | `affcc3b8b92214dfdee9434f5977f7756034589538f5f72be5e51cc24b7243d4` |
 | Appendix A (`paper.md`, heading to EOF) | `89356a974183d09322c0c572b42b77b9480cf011609a73b581c15b2924d38ec3` |
-| `intro/intro.md` | `e26d52906489810aa2268dcc91149cfceb5281c028ed57d096115fbe58fed317` |
+| `intro/intro.md` | `ad455ff503a8abe50220aa24727e5d299fe36e99aecafba7f68791b1a90986dc` |
 | `code/certificates/c385_face.json` | `ce608d0e0c88e4178f8d7549df17f4b89dfb1662ebbbaa72da3aa5bd4c38fda1` |
 | `code/second/check2.py` | `4e28e35bbe6f8122e4326782ddc29ccc6268607d6a256856fe36a416f45ef8d0` |
 | `code/second/compare_inputs.py` | `44950b44452a71203b458b2cf77053287e2a58e5388291a0584a96cf3b808f2f` |
