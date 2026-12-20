@@ -2,7 +2,7 @@
 
 Author: Michaël Perreault (Independent researcher, ORCID https://orcid.org/0009-0003-0017-7658)
 
-Version 1.0.1, 2026-12-07.
+Version 1.1, 2026-12-20.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24940663.svg)](https://doi.org/10.5281/zenodo.24940663)
 
@@ -18,4 +18,4 @@ See the Reproducibility section of the paper: the pinned Lean toolchain and Math
 
 ## Cite as
 
-Perreault, M. Non-normal cyclotomic polytopes for odd m with at least three distinct primes and 3 | m or 385 | m, version 1.0.1. https://doi.org/10.5281/zenodo.24940663 (repository: https://github.com/mik-tf/cyclotomic-polytopes-non-normal). See [CITATION.cff](CITATION.cff).
+Perreault, M. Non-normal cyclotomic polytopes for odd m with at least three distinct primes and 3 | m or 385 | m, version 1.1. https://doi.org/10.5281/zenodo.24940663 (repository: https://github.com/mik-tf/cyclotomic-polytopes-non-normal). See [CITATION.cff](CITATION.cff).

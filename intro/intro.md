@@ -1,8 +1,8 @@
 ---
-title: 'Why do some root-of-unity polytopes fail to decompose? `\\[1.2ex]\large\itshape`{=latex} An introduction to Non-normal cyclotomic polytopes for odd m with at least three distinct primes and 3 | m or 385 | m'
+title: "Why Do Some Root-of-Unity Polytopes Fail to Decompose? Non-Normal Cyclotomic Polytopes for Odd m Divisible by 3 or 385"
 description: "An accessible introduction to why cyclotomic polytopes fail to be normal for every odd m with at least three distinct primes divisible by 3 or 385, starting at m = 105."
 author: "Michaël Perreault"
-date: "2026-12-07"
+date: "2026-12-20"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -18,11 +18,15 @@ date_footer: "YYYY-MM-DD"
 header_title: "Why do some root-of-unity polytopes fail to decompose?"
 ---
 
-DOI of this text: [doi:10.5281/zenodo.24940663](https://doi.org/10.5281/zenodo.24940663)
+**Abstract.** This companion introduction explains the main ideas and geometric meaning of *Non-normal cyclotomic polytopes for odd m with at least three distinct primes and 3 | m or 385 | m*. We describe how roots of unity form a high-dimensional lattice polytope $C_m$, why $m = 105 = 3 \times 5 \times 7$ was the first case left open by Beck and Hoşten [BH06], and how a single boundary-face circuit obstruction combined with box-model extension and tensor lifting proves that $C_m$ is not normal for every odd $m$ with at least three distinct prime factors divisible by $3$ or by $385$. The Lean 4 formalization certifies $C_{105}$ only, while the general theorem rests on paper proofs and exact rational checks.
 
-Take the complex numbers whose $m$-th power is $1$, known as the $m$-th roots of unity, and place them inside the natural grid of integer combinations they generate. The solid shape stretched tightly around these points is called the *cyclotomic polytope* $C_m$. For years it was known that $C_m$ behaves cleanly whenever $m$ has at most two odd prime factors, while the very first case with three odd primes, $m = 105 = 3 \times 5 \times 7$, remained open. Our research paper proves that $C_m$ fails a fundamental whole-number packing property called *normality* at $m = 105$ and for every odd $m$ with at least three distinct prime factors that is divisible by $3$ or by $385 = 5 \times 7 \times 11$.
+**Keywords.** Cyclotomic polytopes; integer decomposition property; normal polytopes; roots of unity; box model; Lean 4.
+
+*Version 1.1, 2026-12-20. Concept DOI: https://doi.org/10.5281/zenodo.24940663. This text is licensed under CC BY 4.0.*
 
 # What is a cyclotomic polytope? {#sec.what}
+
+Take the complex numbers whose $m$-th power is $1$, known as the $m$-th roots of unity, and place them inside the natural grid of integer combinations they generate. The solid shape stretched tightly around these points is called the *cyclotomic polytope* $C_m$. For years it was known that $C_m$ behaves cleanly whenever $m$ has at most two odd prime factors, while the very first case with three odd primes, $m = 105 = 3 \times 5 \times 7$, remained open. Our research paper proves that $C_m$ fails a fundamental whole-number packing property called *normality* at $m = 105$ and for every odd $m$ with at least three distinct prime factors that is divisible by $3$ or by $385 = 5 \times 7 \times 11$.
 
 Every whole number $m$ defines $m$ evenly spaced points around the unit circle in the complex plane, called the $m$-th roots of unity. When we add and subtract these points with whole-number weights, we get a regular grid of points called the *cyclotomic lattice*. In high dimensions, each independent combination of roots gives its own coordinate direction; for $m = 105$, this grid lives in $48$-dimensional space.
 
@@ -56,6 +60,8 @@ For $m = 105$, this entire argument has been checked in two independent ways:
 
 1. **Exact rational arithmetic in code:** two independent Python verification programs and a PARI/GP script verify the face, the rank, the unique relation, and the non-decomposable point with zero floating-point arithmetic.
 2. **A machine-checked Lean 4 proof:** the formal proof in Lean 4 [dMU21] with Mathlib [Mathlib20] checks the cyclotomic polynomial, the root reduction table, the fact that the only grid points of $C_{105}$ are the roots and zero, and the final unconditional theorem that a non-decomposable grid point exists in $13\,C_{105}$, using only Lean's standard axioms and no unproven placeholders.
+
+The Lean 4 formalization certifies the single instance $C_{105}$ only; the general theorem for the infinite families relies on the paper's proofs of Lemmas E, X, XX, and T combined with exact rational checks of the base faces.
 
 # The $3 \times 5 \times 7$ box model {#sec.box}
 
@@ -94,6 +100,8 @@ Our main theorem settles every odd $m$ with at least three distinct prime factor
 
 - **Remaining odd numbers:** odd numbers with at least three distinct prime factors, smallest prime at least $5$, and not divisible by $385$. The smallest open case is $455 = 5 \times 7 \times 13$, followed by $595 = 5 \times 7 \times 17$ and $715 = 5 \times 11 \times 13$. We conjecture that every such odd $m$ also has a non-normal face.
 - **Even numbers:** when $m$ is even, $C_m$ is centrally symmetric (every root comes paired with its negative), so our one-sided boundary faces do not automatically survive. Our paper does not decide the even case.
+
+Thus the paper settles the non-normality of $C_m$ for every odd $m$ with at least three distinct prime factors when $3 \mid m$ or $385 \mid m$, while leaving the remaining odd $m$ (smallest prime at least $5$ with $385 \nmid m$) and all even $m$ undecided.
 
 # Acknowledgements {#sec.ack .unnumbered}
 
